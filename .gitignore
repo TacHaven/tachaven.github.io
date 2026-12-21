@@ -1,0 +1,22 @@
+# Specter / TacHaven.github.io — Schutz vor temporären Dateien & privaten Schlüsseln
+# NIEMALS private Signaturschlüssel oder Secrets ins öffentliche Repository committen!
+*.key
+*.pem
+*.p12
+*.pfx
+*.sig
+.env
+.env.*
+
+# Tauri & Node Build-Artefakte (für Schritt 1 Bravo)
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
