@@ -8,9 +8,10 @@
 .env
 .env.*
 
-# Tauri & Node Build-Artefakte (für Schritt 1 Bravo)
+# Tauri & Node Build-Artefakte (Schritt 1 Bravo)
 node_modules/
 dist/
+dist-tauri/
 src-tauri/target/
 src-tauri/gen/
 

@@ -1,0 +1,123 @@
+name: Build Specter Windows .exe (Tauri)
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release-Version ohne führendes v (leer lassen = Version aus tauri.conf.json, z. B. 3.19.2)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Schlüssel & Version vorab prüfen
+        shell: pwsh
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          INPUT_VERSION: ${{ github.event.inputs.version }}
+        run: |
+          $confPath = "src-tauri/tauri.conf.json"
+          $confRaw = Get-Content -Raw -Path $confPath -Encoding UTF8
+          $conf = $confRaw | ConvertFrom-Json
+
+          if ([string]::IsNullOrWhiteSpace($conf.plugins.updater.pubkey) -or $conf.plugins.updater.pubkey -like "*HIER_DEINEN_PUBLIC_KEY*") {
+            Write-Error "ABBRUCH: Bitte trage zuerst deinen Tauri Public Key in src-tauri/tauri.conf.json (Feld plugins.updater.pubkey) ein!"
+            exit 1
+          }
+          if ([string]::IsNullOrWhiteSpace($env:TAURI_SIGNING_PRIVATE_KEY)) {
+            Write-Error "ABBRUCH: GitHub Secret TAURI_SIGNING_PRIVATE_KEY fehlt! Bitte unter Settings -> Secrets and variables -> Actions anlegen."
+            exit 1
+          }
+
+          $targetVer = ""
+          if (-not [string]::IsNullOrWhiteSpace($env:INPUT_VERSION)) {
+            $targetVer = $env:INPUT_VERSION.Trim().TrimStart('v')
+          } elseif ($env:GITHUB_REF_TYPE -eq "tag" -and $env:GITHUB_REF_NAME -match '^v?(\d+\.\d+\.\d+.*)$') {
+            $targetVer = $Matches[1]
+          }
+
+          if (-not [string]::IsNullOrWhiteSpace($targetVer)) {
+            Write-Host "Synchronisiere Build-Version auf $targetVer ..."
+            $conf.version = $targetVer
+            $conf | ConvertTo-Json -Depth 20 | Set-Content -Path $confPath -Encoding UTF8
+
+            $pkg = Get-Content -Raw -Path "package.json" -Encoding UTF8 | ConvertFrom-Json
+            $pkg.version = $targetVer
+            $pkg | ConvertTo-Json -Depth 10 | Set-Content -Path "package.json" -Encoding UTF8
+
+            $cargo = Get-Content -Raw -Path "src-tauri/Cargo.toml" -Encoding UTF8
+            $cargo = ([regex]'(?m)^version\s*=\s*"[^"]+"').Replace($cargo, "version = `"$targetVer`"", 1)
+            Set-Content -Path "src-tauri/Cargo.toml" -Value $cargo -Encoding UTF8
+          }
+          $finalVer = (Get-Content -Raw -Path $confPath -Encoding UTF8 | ConvertFrom-Json).version
+          Write-Host "Aktive Release-Version: v$finalVer"
+
+      - name: Web-Assets für Tauri in dist-tauri/ bündeln
+        shell: pwsh
+        run: |
+          if (Test-Path "dist-tauri") { Remove-Item -Recurse -Force "dist-tauri" }
+          New-Item -ItemType Directory -Path "dist-tauri" | Out-Null
+          $assets = @("index.html", "manifest.json", "icon-64.png", "icon-192.png", "icon-512.png", "favicon.ico")
+          foreach ($f in $assets) {
+            if (Test-Path $f) {
+              Copy-Item -Path $f -Destination "dist-tauri/$f" -Force
+            }
+          }
+          if (-not (Test-Path "dist-tauri/index.html")) {
+            Write-Error "dist-tauri/index.html fehlt! Bitte sicherstellen, dass index.html im Hauptverzeichnis liegt."
+            exit 1
+          }
+          Get-ChildItem "dist-tauri"
+
+      - name: Node.js einrichten & Tauri CLI installieren
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Abhängigkeiten installieren
+        run: npm install
+
+      - name: Rust-Toolchain einrichten
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Rust-Cache laden
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: './src-tauri -> target'
+
+      - name: Specter Windows-.exe bauen & signiertes GitHub Release veröffentlichen
+        uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        with:
+          tagName: v__VERSION__
+          releaseName: 'Specter v__VERSION__ (Windows Setup)'
+          releaseBody: |
+            ## Specter v__VERSION__ — Windows Desktop-App
+
+            ### Erstinstallation unter Windows
+            1. Lade unten unter **Assets** die Setup-Datei (`..._x64-setup.exe`) herunter.
+            2. Starte die `.exe`. Bei der einmaligen Windows-SmartScreen-Meldung (*„Der Computer wurde durch Windows geschützt“*) auf **Weitere Informationen → Trotzdem ausführen** klicken.
+            3. Specter installiert sich ohne Admin-Rechte im Benutzerverzeichnis inkl. Desktop- und Startmenü-Verknüpfung.
+
+            ### Automatische Updates
+            Künftige Releases erkennt Specter beim Start automatisch über die signierte `latest.json` und bietet die Aktualisierung per Klick an. Ohne Internet startet Specter direkt offline weiter.
+
+            **Web-App / PWA:** https://tachaven.github.io/  
+            **© 2026 Christopher Schmitt • Strikt OFFEN / OSINT**
+          releaseDraft: false
+          prerelease: false
+          includeUpdaterJson: true

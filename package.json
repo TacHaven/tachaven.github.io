@@ -1,0 +1,13 @@
+{
+  "name": "specter-desktop",
+  "version": "3.19.2",
+  "private": true,
+  "description": "Specter — OSINT Tactical Suite (Tauri v2 Windows Desktop Wrapper)",
+  "author": "Christopher Schmitt",
+  "scripts": {
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.2.0"
+  }
+}
