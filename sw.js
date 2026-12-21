@@ -1,8 +1,8 @@
 /* Specter PWA Service Worker — GitHub Pages (Root & Subfolder path-safe)
- * Version: v3.19.3 (Hotfix Briefing-Export — TacHaven.github.io)
+ * Version: v3.19.4 (Prio-0-Hotfix 3D-Globus RenderLoop/Tab-Wechsel — TacHaven.github.io)
  * © 2026 Christopher Schmitt
  */
-const CACHE_NAME = 'specter-ghp-v3.19.3';
+const CACHE_NAME = 'specter-ghp-v3.19.4';
 const PRECACHE_ASSETS = [
   './',
   './index.html',
