@@ -1,8 +1,8 @@
 {
   "name": "Specter — OSINT Tactical App",
   "short_name": "Specter",
-  "description": "Specter v3.21.2 — Offline OSINT-Datenbank (1.385 Systeme, 18 Fachreiter, Schema v2.1, 1.108 2D-CAD-Blueprints), 15 Rechner- & Lage-Module (inkl. Radar-Reichweite, Funk/LOS/SATCOM, Cross-Range, Quiz-Trainer & Übungs-Lage-Generator), Planer-Hub (Fleet-, COMAO- & BMD-Planer), 3D-Globus (EW/GNSS, Sat-Revisit, AAR/GeoJSON/KML/CoT, PIM-Tracks, India Time, KI-Modus, 569+ Zivil-ICAO / 170 Airways, Detailzoom 100×) & OSINT-Kompendium v3.3 (150 Folien, 50 NTDS-Schaubilder) • © 2026 Christopher Schmitt",
-  "start_url": "./",
+  "description": "Specter v3.22.0 — Offline OSINT-Datenbank (1.385 Systeme, 18 Fachreiter, Schema v2.1, 1.108 2D-CAD-Blueprints), 15 Rechner- & Lage-Module (inkl. Radar-Reichweitenkeule mit stufenlosen Reglern & 20 RCS-Presets, Funk/LOS/SATCOM, Cross-Range, Quiz-Trainer & Übungs-Lage-Generator), Planer-Hub (Fleet-, COMAO- & Missile Defense Planner mit 5 Flugprofilen, Starthöhe & Forward-Looker-Radaren), 3D-Globus v0.5.28 (India-Time-Waffenwahl, synchronisierte Ein-Knopf-Live-Simulation, EW/GNSS, Sat-Revisit, AAR/GeoJSON/KML/CoT, PIM-Tracks, KI-Modus) & OSINT-Kompendium v3.3 (150 Folien, 50 NTDS-Schaubilder) • © 2026 Christopher Schmitt",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#050A12",
@@ -16,7 +16,8 @@
     {
       "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
       "src": "./icon-512.png",
