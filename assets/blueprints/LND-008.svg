@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_LND-008" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06111F"/>
+      <stop offset="100%" stop-color="#0A1A30"/>
+    </linearGradient>
+    <pattern id="g16_LND-008" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(56,189,248,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_LND-008" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_LND-008)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_LND-008)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_LND-008)" stroke="rgba(56,189,248,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="62" height="17" rx="4" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.5)" stroke-width="0.9"/>
+  <text x="47" y="23.5" fill="#7DD3FC" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">LND-008</text>
+  <text x="86" y="24" fill="#E0F2FE" font-size="11.8" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">Type 10 (Hitomaru)</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="9" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">JPN</text>
+  <line x1="16" y1="35" x2="624" y2="35" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+  <line x1="95" y1="184" x2="545" y2="184" stroke="rgba(56,189,248,0.5)" stroke-width="1" stroke-dasharray="5,3"/><rect x="178" y="158.5" width="266" height="25.0" rx="12.5" fill="rgba(0,0,0,0.35)" stroke="#38BDF8" stroke-width="1.7"/><line x1="188" y1="161.5" x2="434" y2="161.5" stroke="#7DD3FC" stroke-width="0.8" opacity="0.6"/><circle cx="194.5" cy="171" r="8.5" fill="rgba(56,189,248,0.14)" stroke="#7DD3FC" stroke-width="1.2"/><circle cx="194.5" cy="171" r="2.4" fill="#38BDF8"/><circle cx="241.1" cy="171" r="8.5" fill="rgba(56,189,248,0.14)" stroke="#7DD3FC" stroke-width="1.2"/><circle cx="241.1" cy="171" r="2.4" fill="#38BDF8"/><circle cx="287.7" cy="171" r="8.5" fill="rgba(56,189,248,0.14)" stroke="#7DD3FC" stroke-width="1.2"/><circle cx="287.7" cy="171" r="2.4" fill="#38BDF8"/><circle cx="334.3" cy="171" r="8.5" fill="rgba(56,189,248,0.14)" stroke="#7DD3FC" stroke-width="1.2"/><circle cx="334.3" cy="171" r="2.4" fill="#38BDF8"/><circle cx="380.9" cy="171" r="8.5" fill="rgba(56,189,248,0.14)" stroke="#7DD3FC" stroke-width="1.2"/><circle cx="380.9" cy="171" r="2.4" fill="#38BDF8"/><circle cx="427.5" cy="171" r="8.5" fill="rgba(56,189,248,0.14)" stroke="#7DD3FC" stroke-width="1.2"/><circle cx="427.5" cy="171" r="2.4" fill="#38BDF8"/><polygon points="172,158 186,136 426,136 454,152 448,162 178,162" fill="rgba(56,189,248,0.14)" stroke="#38BDF8" stroke-width="1.8"/><rect x="186" y="148" width="254" height="11" fill="rgba(56,189,248,0.24)" stroke="#7DD3FC" stroke-width="0.9"/><polygon points="208,136 218,113 348,112 396,125 376,136" fill="rgba(56,189,248,0.24)" stroke="#38BDF8" stroke-width="1.8"/><line x1="382" y1="123" x2="532" y2="118" stroke="#E0F2FE" stroke-width="4.4" stroke-linecap="round"/><rect x="442" y="117" width="28" height="7.5" rx="2" fill="rgba(56,189,248,0.24)" stroke="#7DD3FC" stroke-width="1.1" transform="rotate(-1.5 456 121)"/><rect x="292" y="102" width="14" height="10" rx="2" fill="rgba(56,189,248,0.14)" stroke="#7DD3FC" stroke-width="1.1"/><circle cx="299" cy="106" r="2.2" fill="#FBBF24"/><polyline points="299,106 224,70 210,70" fill="none" stroke="#FBBF24" stroke-width="0.9" opacity="0.85"/><text x="207" y="73" fill="#FDE68A" font-size="8.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">Kdt-Rundblick / WBG</text><circle cx="458" cy="120" r="2.2" fill="#FBBF24"/><polyline points="458,120 480,74 494,74" fill="none" stroke="#FBBF24" stroke-width="0.9" opacity="0.85"/><text x="497" y="77" fill="#FDE68A" font-size="8.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">120 mm JSW L44 Glatt</text><line x1="172" y1="202" x2="532" y2="202" stroke="#64748B" stroke-width="0.9" stroke-dasharray="3,2"/><line x1="172" y1="198" x2="172" y2="206" stroke="#94A3B8" stroke-width="1"/><line x1="532" y1="198" x2="532" y2="206" stroke="#94A3B8" stroke-width="1"/><rect x="310.0" y="195" width="84" height="13" rx="3" fill="rgba(6,14,26,0.85)"/><text x="352.0" y="205" fill="#CBD5E1" font-size="8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">~9,8–10,9 m • ~44 t</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">Kampfpanzer (MBT) • ~44 t • ~70 km/h • 120 mm JSW L44 Glattrohr</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

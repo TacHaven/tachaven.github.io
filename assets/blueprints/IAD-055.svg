@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_IAD-055" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#15070A"/>
+      <stop offset="100%" stop-color="#220C10"/>
+    </linearGradient>
+    <pattern id="g16_IAD-055" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(248,113,113,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_IAD-055" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_IAD-055)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_IAD-055)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_IAD-055)" stroke="rgba(248,113,113,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#F87171" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="62" height="17" rx="4" fill="rgba(248,113,113,0.16)" stroke="rgba(248,113,113,0.5)" stroke-width="0.9"/>
+  <text x="47" y="23.5" fill="#FCA5A5" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">IAD-055</text>
+  <text x="86" y="24" fill="#FEE2E2" font-size="11.8" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">S-300PS / S-300PT (SA-10 Grumble)</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="9" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">RUS / BLR / UKR / Ex…</text>
+  <line x1="16" y1="35" x2="624" y2="35" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+  <line x1="95" y1="184" x2="545" y2="184" stroke="rgba(248,113,113,0.5)" stroke-width="1" stroke-dasharray="5,3"/><circle cx="186" cy="169" r="14.5" fill="rgba(0,0,0,0.45)" stroke="#F87171" stroke-width="1.9"/><circle cx="186" cy="169" r="9.5" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.1"/><circle cx="186" cy="169" r="2.6" fill="#F87171"/><circle cx="250" cy="169" r="14.5" fill="rgba(0,0,0,0.45)" stroke="#F87171" stroke-width="1.9"/><circle cx="250" cy="169" r="9.5" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.1"/><circle cx="250" cy="169" r="2.6" fill="#F87171"/><circle cx="368" cy="169" r="14.5" fill="rgba(0,0,0,0.45)" stroke="#F87171" stroke-width="1.9"/><circle cx="368" cy="169" r="9.5" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.1"/><circle cx="368" cy="169" r="2.6" fill="#F87171"/><circle cx="432" cy="169" r="14.5" fill="rgba(0,0,0,0.45)" stroke="#F87171" stroke-width="1.9"/><circle cx="432" cy="169" r="9.5" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.1"/><circle cx="432" cy="169" r="2.6" fill="#F87171"/><rect x="158" y="142" width="304" height="18" fill="rgba(248,113,113,0.14)" stroke="#F87171" stroke-width="1.7"/><polygon points="418,142 418,104 468,104 478,128 478,142" fill="rgba(248,113,113,0.24)" stroke="#F87171" stroke-width="1.7"/><rect x="172" y="56" width="54" height="86" rx="3" fill="rgba(248,113,113,0.24)" stroke="#FBBF24" stroke-width="1.8"/><line x1="184" y1="58" x2="184" y2="140" stroke="#FCA5A5" stroke-width="1.2"/><line x1="198" y1="58" x2="198" y2="140" stroke="#FCA5A5" stroke-width="1.2"/><line x1="212" y1="58" x2="212" y2="140" stroke="#FCA5A5" stroke-width="1.2"/><circle cx="226" cy="72" r="2.2" fill="#FBBF24"/><polyline points="226,72 272,66 286,66" fill="none" stroke="#FBBF24" stroke-width="0.9" opacity="0.85"/><text x="289" y="69" fill="#FDE68A" font-size="8.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Vertikal-Startzellen (360°)</text><circle cx="448" cy="108" r="2.2" fill="#FBBF24"/><polyline points="448,108 492,86 506,86" fill="none" stroke="#FBBF24" stroke-width="0.9" opacity="0.85"/><text x="509" y="89" fill="#FDE68A" font-size="8.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">8×8 TEL</text><line x1="158" y1="202" x2="478" y2="202" stroke="#64748B" stroke-width="0.9" stroke-dasharray="3,2"/><line x1="158" y1="198" x2="158" y2="206" stroke="#94A3B8" stroke-width="1"/><line x1="478" y1="198" x2="478" y2="206" stroke="#94A3B8" stroke-width="1"/><rect x="276.0" y="195" width="84" height="13" rx="3" fill="rgba(6,14,26,0.85)"/><text x="318.0" y="205" fill="#CBD5E1" font-size="8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">8×8 Mobil • ~40–48</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">IADS / SAM (Weitbereich) • 4 vertikale Startrohre je  • ~40–48</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_SW-138" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#15070A"/>
+      <stop offset="100%" stop-color="#220C10"/>
+    </linearGradient>
+    <pattern id="g16_SW-138" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(248,113,113,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_SW-138" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_SW-138)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_SW-138)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_SW-138)" stroke="rgba(248,113,113,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#F87171" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(248,113,113,0.16)" stroke="rgba(248,113,113,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#FCA5A5" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">SW-138</text>
+  <text x="82" y="24" fill="#FEE2E2" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">Nanuchka III-Klasse</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • RED • OSINT</text>
+  <text x="82" y="36" fill="#CBD5E1" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">RUS (WMF – NF / BF / PF) • Korvette</text>
+  <line x1="24" y1="178" x2="616" y2="178" stroke="rgba(248,113,113,0.35)" stroke-width="1.1" stroke-dasharray="6 4"/>
+  <polygon points="122,160 518,154 494,178 132,178" fill="rgba(248,113,113,0.16)" stroke="#F87171" stroke-width="1.6"/>
+  <polygon points="222,160 236,132 374,132 396,156" fill="rgba(248,113,113,0.28)" stroke="#F87171" stroke-width="1.4"/>
+  <rect x="352" y="137" width="18" height="4.5" fill="#FBBF24" fill-opacity="0.85"/>
+  <polygon points="304,132 310,96 318,96 326,132" fill="rgba(248,113,113,0.28)" stroke="#F87171" stroke-width="1.2"/>
+  <polygon points="434,155 438,147 450,147 454,155" fill="rgba(68,16,22,0.78)" stroke="#F87171" stroke-width="1.1"/>
+  <line x1="450" y1="150" x2="468" y2="144" stroke="#FBBF24" stroke-width="1.7"/>
+  <g transform="translate(164,156) rotate(-26)"><rect x="0" y="-5" width="22" height="5" rx="1" fill="rgba(68,16,22,0.78)" stroke="#FBBF24" stroke-width="1.2"/></g>
+  <g transform="translate(178,156) rotate(-26)"><rect x="0" y="-5" width="22" height="5" rx="1" fill="rgba(68,16,22,0.78)" stroke="#FBBF24" stroke-width="1.2"/></g>
+  <circle cx="180.0" cy="144.0" r="2.2" fill="#FBBF24"/><polyline points="180.0,144.0 128.0,104.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="132.0" y="107.0" fill="#FBBF24" font-size="8.6" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">6x P-120 Malachit bzw…</text>
+  <circle cx="314.0" cy="98.0" r="2.2" fill="#FBBF24"/><polyline points="314.0,98.0 386.0,74.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="390.0" y="77.0" fill="#FBBF24" font-size="8.6" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Titanit , MR-123 Wympel</text>
+  <circle cx="454.0" cy="146.0" r="2.2" fill="#FBBF24"/><polyline points="454.0,146.0 502.0,114.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="506.0" y="117.0" fill="#FBBF24" font-size="8.6" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">76 mm AK-176</text>
+  <line x1="122.0" y1="201.0" x2="122.0" y2="211.0" stroke="#FCA5A5" stroke-width="0.9" opacity="0.75"/><line x1="518.0" y1="201.0" x2="518.0" y2="211.0" stroke="#FCA5A5" stroke-width="0.9" opacity="0.75"/><line x1="122.0" y1="206.0" x2="254.2" y2="206.0" stroke="#FCA5A5" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="385.8" y1="206.0" x2="518.0" y2="206.0" stroke="#FCA5A5" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="320.0" y="209.0" fill="#FEE2E2" font-size="9.3" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">L = 59,3 m • 730 t</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#CBD5E1" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">Korvette • 730 t • 32 kn • 20x Osa-MA</text>
+  <text x="622" y="231" fill="#CBD5E1" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

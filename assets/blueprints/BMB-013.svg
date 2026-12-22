@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_BMB-013" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06111F"/>
+      <stop offset="100%" stop-color="#0A1A30"/>
+    </linearGradient>
+    <pattern id="g16_BMB-013" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(56,189,248,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_BMB-013" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_BMB-013)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_BMB-013)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_BMB-013)" stroke="rgba(56,189,248,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#7DD3FC" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">BMB-013</text>
+  <text x="82" y="24" fill="#E0F2FE" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">Massive Air-Burst Blast Bomb (MOAB)</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • BLUE • OSINT</text>
+  <text x="82" y="36" fill="#94A3B8" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">USA (USAF / AFRL) • GPS- / EO-Bombe</text>
+  <line x1="36" y1="132" x2="604" y2="132" stroke="rgba(56,189,248,0.35)" stroke-width="0.8" stroke-dasharray="8 4"/>
+  <path d="M92,107 L466,107 Q532,107 548,132 Q532,157 466,157 L92,157 Z" fill="rgba(56,189,248,0.16)" stroke="#38BDF8" stroke-width="1.7"/>
+  <polygon points="274,107 262,87 336,89 348,107" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.2"/>
+  <polygon points="274,157 262,177 336,175 348,157" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="98" y="89" width="24" height="18" fill="none" stroke="#FBBF24" stroke-width="1.4"/><line x1="110" y1="89" x2="110" y2="107" stroke="#FBBF24" stroke-width="0.9"/><line x1="98" y1="98" x2="122" y2="98" stroke="#FBBF24" stroke-width="0.9"/>
+  <rect x="98" y="157" width="24" height="18" fill="none" stroke="#FBBF24" stroke-width="1.4"/><line x1="110" y1="157" x2="110" y2="175" stroke="#FBBF24" stroke-width="0.9"/><line x1="98" y1="166" x2="122" y2="166" stroke="#FBBF24" stroke-width="0.9"/>
+  <circle cx="110.0" cy="89.0" r="2.2" fill="#FBBF24"/><polyline points="110.0,89.0 166.0,70.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="170.0" y="73.0" fill="#FBBF24" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Gitter-Steuerflossen (Luftabwurf)</text>
+  <circle cx="474.0" cy="111.0" r="2.2" fill="#FBBF24"/><polyline points="474.0,111.0 548.0,80.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="544.0" y="83.0" fill="#FBBF24" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">~8.500 kg H6-Sprengstoff</text>
+  <line x1="92.0" y1="201.0" x2="92.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="548.0" y1="201.0" x2="548.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="92.0" y1="206.0" x2="254.2" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="385.8" y1="206.0" x2="548.0" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="320.0" y="209.0" fill="#E0F2FE" font-size="9.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">~9.800 kg / 21.60…</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">GPS- / EO-Bombe • INS + GPS • ~8.500 kg H6-Sprengstoff • RW ~2–4 (Steue…</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

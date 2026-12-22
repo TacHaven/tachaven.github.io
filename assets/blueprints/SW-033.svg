@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_SW-033" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06111F"/>
+      <stop offset="100%" stop-color="#0A1A30"/>
+    </linearGradient>
+    <pattern id="g16_SW-033" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(56,189,248,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_SW-033" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_SW-033)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_SW-033)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_SW-033)" stroke="rgba(56,189,248,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#7DD3FC" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">SW-033</text>
+  <text x="82" y="24" fill="#E0F2FE" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">Horizon-Klasse (Forbin / Andrea Doria)</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • BLUE • OSINT</text>
+  <text x="82" y="36" fill="#94A3B8" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">FRA / ITA (NATO) • Zerstörer</text>
+  <line x1="28" y1="178" x2="612" y2="178" stroke="rgba(56,189,248,0.35)" stroke-width="1.1" stroke-dasharray="6 4"/>
+  <path d="M64,178 L76,192 L542,192 Q566,192 562,182 L556,178" fill="rgba(56,189,248,0.16)" fill-opacity="0.35" stroke="#38BDF8" stroke-width="0.9" stroke-dasharray="3 2.5"/>
+  <rect x="78" y="180" width="8" height="12" fill="none" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="2 2"/>
+  <polygon points="54.0,155.0 450.0,155.0 462.0,150.0 586.0,146.0 560.0,178.0 64.0,178.0" fill="rgba(56,189,248,0.16)" stroke="#38BDF8" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="58" y1="168.5" x2="574.3" y2="166.5" stroke="#7DD3FC" stroke-width="0.8" opacity="0.55"/>
+  <polygon points="134.0,155.0 142.0,130.0 242.0,130.0 248.0,155.0" fill="rgba(56,189,248,0.16)" stroke="#38BDF8" stroke-width="1.3" stroke-linejoin="round"/>
+  <polygon points="248.0,155.0 258.0,124.0 424.0,124.0 438.0,150.0" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.3" stroke-linejoin="round"/>
+  <rect x="402" y="128" width="16" height="4" rx="1" fill="#FBBF24" fill-opacity="0.85"/>
+  <polygon points="350.0,124.0 358.0,108.0 406.0,108.0 414.0,124.0" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.3" stroke-linejoin="round"/>
+  <rect x="392" y="112" width="12" height="4" rx="1" fill="#FBBF24" fill-opacity="0.85"/>
+  <polygon points="356,108 365,58 375,58 384,108" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.3"/>
+  <circle cx="370" cy="54" r="5.5" fill="rgba(12,38,68,0.75)" stroke="#FBBF24" stroke-width="1.2"/>
+  <line x1="370" y1="49" x2="370" y2="40" stroke="#7DD3FC" stroke-width="1.1"/>
+  <polygon points="216,130 221,104 231,104 236,130" fill="rgba(56,189,248,0.16)" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="213" y="94" width="26" height="9" rx="1.5" fill="rgba(12,38,68,0.75)" stroke="#FBBF24" stroke-width="1.3"/>
+  <line x1="216" y1="98.5" x2="236" y2="98.5" stroke="#FBBF24" stroke-width="0.8"/>
+  <polygon points="282,124 277,106 303,106 308,124" fill="rgba(56,189,248,0.16)" stroke="#38BDF8" stroke-width="1.2"/>
+  <line x1="277" y1="109" x2="303" y2="109" stroke="#7DD3FC" stroke-width="1.2"/>
+  <polygon points="500.5,150 502.4,141.4 515.7,141.4 520.5,150" fill="rgba(12,38,68,0.75)" stroke="#38BDF8" stroke-width="1.2"/>
+  <line x1="516.6" y1="144.3" x2="533.8" y2="137.7" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="417.5,124 419.2,116.3 431.1,116.3 435.4,124" fill="rgba(12,38,68,0.75)" stroke="#38BDF8" stroke-width="1.2"/>
+  <line x1="431.9" y1="118.9" x2="447.2" y2="113.0" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="452" y="146" width="36" height="4" fill="#FBBF24" fill-opacity="0.35" stroke="#FBBF24" stroke-width="1.1"/>
+  <line x1="456" y1="150" x2="456" y2="164" stroke="#FBBF24" stroke-width="0.7" stroke-dasharray="2 2" opacity="0.7"/>
+  <line x1="462" y1="150" x2="462" y2="164" stroke="#FBBF24" stroke-width="0.7" stroke-dasharray="2 2" opacity="0.7"/>
+  <line x1="468" y1="150" x2="468" y2="164" stroke="#FBBF24" stroke-width="0.7" stroke-dasharray="2 2" opacity="0.7"/>
+  <line x1="474" y1="150" x2="474" y2="164" stroke="#FBBF24" stroke-width="0.7" stroke-dasharray="2 2" opacity="0.7"/>
+  <line x1="480" y1="150" x2="480" y2="164" stroke="#FBBF24" stroke-width="0.7" stroke-dasharray="2 2" opacity="0.7"/>
+  <g transform="translate(314,144) rotate(-28)"><rect x="0" y="-4.2" width="16" height="4.2" rx="1.5" fill="rgba(12,38,68,0.75)" stroke="#FBBF24" stroke-width="1.2"/></g>
+  <g transform="translate(321,144) rotate(-28)"><rect x="0" y="-4.2" width="16" height="4.2" rx="1.5" fill="rgba(12,38,68,0.75)" stroke="#FBBF24" stroke-width="1.2"/></g>
+  <line x1="58" y1="155" x2="132" y2="155" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="95.0" y="152" fill="#FBBF24" font-size="7.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">HELO</text>
+  <circle cx="370.0" cy="56.0" r="2.2" fill="#FBBF24"/><polyline points="370.0,56.0 444.0,58.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="448.0" y="61.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">EMPAR Multifunktionsradar</text>
+  <circle cx="226.0" cy="94.0" r="2.2" fill="#FBBF24"/><polyline points="226.0,94.0 154.0,76.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="150.0" y="79.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">S1850M L-Band</text>
+  <circle cx="470.0" cy="146.0" r="2.2" fill="#FBBF24"/><polyline points="470.0,146.0 518.0,110.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="522.0" y="113.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">48× Sylver A50</text>
+  <line x1="54.0" y1="201.0" x2="54.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="586.0" y1="201.0" x2="586.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="54.0" y1="206.0" x2="274.8" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="365.2" y1="206.0" x2="586.0" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="320.0" y="209.0" fill="#E0F2FE" font-size="9.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">L = 152,9 m</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">Horizon (Forbin/A. Doria) • EMPAR + S1850M • 48× Sylver A50 (Aster 30) • 2× …</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

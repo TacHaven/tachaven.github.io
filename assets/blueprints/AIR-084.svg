@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_AIR-084" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#15070A"/>
+      <stop offset="100%" stop-color="#220C10"/>
+    </linearGradient>
+    <pattern id="g16_AIR-084" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(248,113,113,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_AIR-084" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_AIR-084)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_AIR-084)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_AIR-084)" stroke="rgba(248,113,113,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#F87171" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(248,113,113,0.16)" stroke="rgba(248,113,113,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#FCA5A5" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">AIR-084</text>
+  <text x="82" y="24" fill="#FEE2E2" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">Fagin (J-20 / J-20A / J-20S)</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • RED • OSINT</text>
+  <text x="82" y="36" fill="#CBD5E1" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">CHN (PLAAF) • Kampfjet / Jäger</text>
+  <line x1="36" y1="138" x2="604" y2="138" stroke="rgba(248,113,113,0.35)" stroke-width="0.8" stroke-dasharray="8 4"/>
+        <polygon points="148,130 116,86 142,86 184,128" fill="rgba(248,113,113,0.28)" stroke="#F87171" stroke-width="1.5"/>
+        <polygon points="140,148 122,166 154,164 176,148" fill="rgba(248,113,113,0.28)" stroke="#FBBF24" stroke-width="1.2"/>
+        <path d="M114,147 L114,130 L218,125 L402,122 L456,112 Q492,112 512,125 L580,138 L516,148 L398,150 L114,148 Z" fill="rgba(248,113,113,0.16)" stroke="#F87171" stroke-width="1.6"/>
+        <line x1="210" y1="137" x2="578" y2="138" stroke="#FCA5A5" stroke-width="1" opacity="0.7"/>
+        <path d="M432,122 Q468,104 510,124 Z" fill="rgba(68,16,22,0.75)" stroke="#FBBF24" stroke-width="1.3"/>
+        <polygon points="392,132 430,130 422,138 386,139" fill="rgba(248,113,113,0.28)" stroke="#FBBF24" stroke-width="1.3"/>
+        <polygon points="338,134 388,133 382,147 334,147" fill="rgba(68,16,22,0.75)" stroke="#F87171" stroke-width="1.2"/>
+        <rect x="234" y="142" width="92" height="8" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-width="0.9" stroke-dasharray="3 2"/>
+        <polygon points="114,132 96,135 96,144 114,146" fill="rgba(68,16,22,0.75)" stroke="#F87171" stroke-width="1.2"/>
+        <circle cx="410.0" cy="132.0" r="2.2" fill="#FBBF24"/><polyline points="410.0,132.0 456.0,82.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="460.0" y="85.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Stealth-Canards</text><circle cx="144.0" cy="164.0" r="2.2" fill="#FBBF24"/><polyline points="144.0,164.0 195.0,182.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="199.0" y="185.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Unterrumpf-Stabilisatoren</text><circle cx="280.0" cy="148.0" r="2.2" fill="#FBBF24"/><polyline points="280.0,148.0 295.0,182.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="299.0" y="185.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">PL-15 Internschacht</text>
+  <line x1="86.0" y1="201.0" x2="86.0" y2="211.0" stroke="#FCA5A5" stroke-width="0.9" opacity="0.75"/><line x1="574.0" y1="201.0" x2="574.0" y2="211.0" stroke="#FCA5A5" stroke-width="0.9" opacity="0.75"/><line x1="86.0" y1="206.0" x2="240.0" y2="206.0" stroke="#FCA5A5" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="420.0" y1="206.0" x2="574.0" y2="206.0" stroke="#FCA5A5" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="330.0" y="209.0" fill="#FEE2E2" font-size="9.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">L = 21,20 m • SpW 13,01 m</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#CBD5E1" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">J-20 Mighty Dragon (PLAAF) • 5. Gen. Canard-Stealth • AESA • PL-15 / PL-17</text>
+  <text x="622" y="231" fill="#CBD5E1" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

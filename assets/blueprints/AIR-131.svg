@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_AIR-131" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06111F"/>
+      <stop offset="100%" stop-color="#0A1A30"/>
+    </linearGradient>
+    <pattern id="g16_AIR-131" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(56,189,248,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_AIR-131" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_AIR-131)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_AIR-131)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_AIR-131)" stroke="rgba(56,189,248,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="62" height="17" rx="4" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.5)" stroke-width="0.9"/>
+  <text x="47" y="23.5" fill="#7DD3FC" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">AIR-131</text>
+  <text x="86" y="24" fill="#E0F2FE" font-size="11.8" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">P-3C Orion (CUP+ / Auslauf-MPA)</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="9" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">DEU / JPN / PRT / ES…</text>
+  <line x1="16" y1="35" x2="624" y2="35" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+  <path d="M126,134 L152,132 L212,126 L432,126 Q476,128 494,140 Q476,150 430,150 L184,146 L152,140 L126,138 Z" fill="rgba(56,189,248,0.14)" stroke="#38BDF8" stroke-width="1.8"/><polygon points="172,129 196,82 222,82 224,127" fill="rgba(56,189,248,0.24)" stroke="#38BDF8" stroke-width="1.6"/><line x1="126" y1="136" x2="94" y2="136" stroke="#FBBF24" stroke-width="2.8"/><ellipse cx="328" cy="146" rx="34" ry="8" fill="rgba(56,189,248,0.24)" stroke="#7DD3FC" stroke-width="1.3"/><line x1="364" y1="126" x2="364" y2="164" stroke="#E0F2FE" stroke-width="2.2"/><circle cx="104" cy="136" r="2.2" fill="#FBBF24"/><polyline points="104,136 130,80 144,80" fill="none" stroke="#FBBF24" stroke-width="0.9" opacity="0.85"/><text x="147" y="83" fill="#FDE68A" font-size="8.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">MAD-Heckausleger (ASW)</text><circle cx="364" cy="132" r="2.2" fill="#FBBF24"/><polyline points="364,132 412,80 426,80" fill="none" stroke="#FBBF24" stroke-width="0.9" opacity="0.85"/><text x="429" y="83" fill="#FDE68A" font-size="8.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">4× Turboprop + Seeraumradar</text><line x1="94" y1="200" x2="494" y2="200" stroke="#64748B" stroke-width="0.9" stroke-dasharray="3,2"/><line x1="94" y1="196" x2="94" y2="204" stroke="#94A3B8" stroke-width="1"/><line x1="494" y1="196" x2="494" y2="204" stroke="#94A3B8" stroke-width="1"/><rect x="252.0" y="193" width="84" height="13" rx="3" fill="rgba(6,14,26,0.85)"/><text x="294.0" y="203" fill="#CBD5E1" font-size="8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">L: 35,6 m • 405 kn • MPA/ASW</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">Seefernaufklärer (MPA) • ~405 kn • ~28.300 ft</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

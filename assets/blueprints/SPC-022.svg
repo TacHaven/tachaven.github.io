@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_SPC-022" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#15070A"/>
+      <stop offset="100%" stop-color="#220C10"/>
+    </linearGradient>
+    <pattern id="g16_SPC-022" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(248,113,113,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_SPC-022" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_SPC-022)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_SPC-022)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_SPC-022)" stroke="rgba(248,113,113,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#F87171" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(248,113,113,0.16)" stroke="rgba(248,113,113,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#FCA5A5" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">SPC-022</text>
+  <text x="82" y="24" fill="#FEE2E2" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">Blagovest, Meridian-M &amp; Sfera / Rasswet</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • RED • OSINT</text>
+  <text x="82" y="36" fill="#CBD5E1" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">RUS (WKS / Roskosmos) • SatCom / Datenrelais</text>
+  <path d="M40,192 Q320,164 600,192" fill="none" stroke="rgba(248,113,113,0.35)" stroke-width="1.2" stroke-dasharray="6 4"/>
+            <rect x="62" y="92" width="162" height="34" rx="2" fill="rgba(248,113,113,0.16)" stroke="#F87171" stroke-width="1.3"/><line x1="86" y1="92" x2="86" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="110" y1="92" x2="110" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="134" y1="92" x2="134" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="158" y1="92" x2="158" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="182" y1="92" x2="182" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="206" y1="92" x2="206" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="62" y1="109.0" x2="224" y2="109.0" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/>
+            <rect x="416" y="92" width="162" height="34" rx="2" fill="rgba(248,113,113,0.16)" stroke="#F87171" stroke-width="1.3"/><line x1="440" y1="92" x2="440" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="464" y1="92" x2="464" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="488" y1="92" x2="488" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="512" y1="92" x2="512" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="536" y1="92" x2="536" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="560" y1="92" x2="560" y2="126" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/><line x1="416" y1="109.0" x2="578" y2="109.0" stroke="#FCA5A5" stroke-width="0.7" opacity="0.6"/>
+            <line x1="224" y1="109" x2="274" y2="109" stroke="#F87171" stroke-width="2.2"/>
+            <line x1="366" y1="109" x2="416" y2="109" stroke="#F87171" stroke-width="2.2"/>
+            <rect x="274" y="80" width="92" height="56" rx="5" fill="rgba(248,113,113,0.28)" stroke="#F87171" stroke-width="1.6"/>
+            <!-- Dual Parabolic Ka/X/UHF SatCom Dishes -->
+            <path d="M258,136 Q282,164 306,136 Z" fill="rgba(68,16,22,0.78)" stroke="#FBBF24" stroke-width="1.5"/>
+            <path d="M334,136 Q358,164 382,136 Z" fill="rgba(68,16,22,0.78)" stroke="#FBBF24" stroke-width="1.5"/>
+            <circle cx="378.0" cy="150.0" r="2.2" fill="#FBBF24"/><polyline points="378.0,150.0 446.0,156.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="442.0" y="159.0" fill="#FBBF24" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">Ka-/X-/UHF-Transponder-Parabolantennen</text><circle cx="320.0" cy="80.0" r="2.2" fill="#FBBF24"/><polyline points="320.0,80.0 396.0,62.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="400.0" y="65.0" fill="#FBBF24" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">C-/Ka-/Q-Band</text>
+  <line x1="66.0" y1="201.0" x2="66.0" y2="211.0" stroke="#FCA5A5" stroke-width="0.9" opacity="0.75"/><line x1="574.0" y1="201.0" x2="574.0" y2="211.0" stroke="#FCA5A5" stroke-width="0.9" opacity="0.75"/><line x1="66.0" y1="206.0" x2="223.2" y2="206.0" stroke="#FCA5A5" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="416.8" y1="206.0" x2="574.0" y2="206.0" stroke="#FCA5A5" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="320.0" y="209.0" fill="#FEE2E2" font-size="9.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">GEO (~35.786 Blagovest) / H…</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#CBD5E1" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">SatCom / Datenrelais • 4 Blagovest + ~4–5… • C-/Ka-/Q-Band • Bis ~100+ Mbit/s</text>
+  <text x="622" y="231" fill="#CBD5E1" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

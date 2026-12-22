@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_UWW-042" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#15070A"/>
+      <stop offset="100%" stop-color="#220C10"/>
+    </linearGradient>
+    <pattern id="g16_UWW-042" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(248,113,113,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_UWW-042" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_UWW-042)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_UWW-042)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_UWW-042)" stroke="rgba(248,113,113,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#F87171" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="62" height="17" rx="4" fill="rgba(248,113,113,0.16)" stroke="rgba(248,113,113,0.5)" stroke-width="0.9"/>
+  <text x="47" y="23.5" fill="#FCA5A5" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">UWW-042</text>
+  <text x="86" y="24" fill="#FEE2E2" font-size="11.8" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">Paket-E/NK M-15 (324 mm Anti-Torpedo)</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="9" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">RUS</text>
+  <line x1="16" y1="35" x2="624" y2="35" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+  <path d="M205,125 L431,125 Q455,136 431,147 L205,147 Z" fill="rgba(248,113,113,0.14)" stroke="#F87171" stroke-width="1.8"/><rect x="187" y="128" width="18" height="16" fill="rgba(248,113,113,0.24)" stroke="#FCA5A5" stroke-width="1.4"/><line x1="395" y1="125" x2="395" y2="147" stroke="#FBBF24" stroke-width="1.2"/><circle cx="437" cy="134" r="2.2" fill="#FBBF24"/><polyline points="437,134 400,78 386,78" fill="none" stroke="#FBBF24" stroke-width="0.9" opacity="0.85"/><text x="383" y="81" fill="#FDE68A" font-size="8.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">Sonarsuchkopf / Akustik</text><circle cx="197" cy="136" r="2.2" fill="#FBBF24"/><polyline points="197,136 235,178 249,178" fill="none" stroke="#FBBF24" stroke-width="0.9" opacity="0.85"/><text x="252" y="181" fill="#FDE68A" font-size="8.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Antrieb / Düse</text><line x1="187" y1="200" x2="455" y2="200" stroke="#64748B" stroke-width="0.9" stroke-dasharray="3,2"/><line x1="187" y1="196" x2="187" y2="204" stroke="#94A3B8" stroke-width="1"/><line x1="455" y1="196" x2="455" y2="204" stroke="#94A3B8" stroke-width="1"/><rect x="279.0" y="193" width="84" height="13" rx="3" fill="rgba(6,14,26,0.85)"/><text x="321.0" y="203" fill="#CBD5E1" font-size="8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">Kaliber: 324 mm • ~50 kn</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">Torpedoabwehr (Hardkill / ATT) • 324 / ~390 • ~0,4–0,8</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

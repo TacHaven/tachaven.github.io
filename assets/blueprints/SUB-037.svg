@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_SUB-037" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#061510"/>
+      <stop offset="100%" stop-color="#0A221A"/>
+    </linearGradient>
+    <pattern id="g16_SUB-037" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(52,211,153,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_SUB-037" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_SUB-037)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(52,211,153,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_SUB-037)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_SUB-037)" stroke="rgba(52,211,153,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#34D399" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(52,211,153,0.16)" stroke="rgba(52,211,153,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#6EE7B7" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">SUB-037</text>
+  <text x="82" y="24" fill="#D1FAE5" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">Arihant-Klasse (SSBN – INS Arihant / Arigha…</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • GREEN • OSINT</text>
+  <text x="82" y="36" fill="#94A3B8" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">IND (Indian Navy / Strategic Forces Command) • SSBN</text>
+  <line x1="36" y1="142" x2="604" y2="142" stroke="rgba(52,211,153,0.35)" stroke-width="0.9" stroke-dasharray="8 4"/>
+  <path d="M86,140 Q132,121 188,121 L206,115 L392,115 L412,121 L520,121 Q578,121 578,142 Q578,163 520,163 L157,163 Q127,163 86,144 Z" fill="rgba(52,211,153,0.16)" stroke="#34D399" stroke-width="1.6"/>
+  <path d="M538,125 A17,17 0 0,1 538,159" fill="none" stroke="#FBBF24" stroke-width="1" stroke-dasharray="2.5 2"/>
+  <path d="M412,123 L416,92 Q466,92 470,97 L476,123 Z" fill="rgba(52,211,153,0.28)" stroke="#34D399" stroke-width="1.4"/>
+  <line x1="436.4" y1="92" x2="436.4" y2="77" stroke="#FBBF24" stroke-width="1.4"/>
+  <line x1="449.1" y1="92" x2="449.1" y2="82" stroke="#6EE7B7" stroke-width="1.1"/>
+  <rect x="226.7" y="123.0" width="10.9" height="29.4" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-width="0.8" stroke-dasharray="2 1.5"/>
+  <rect x="249.3" y="123.0" width="10.9" height="29.4" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-width="0.8" stroke-dasharray="2 1.5"/>
+  <rect x="271.9" y="123.0" width="10.9" height="29.4" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-width="0.8" stroke-dasharray="2 1.5"/>
+  <rect x="294.5" y="123.0" width="10.9" height="29.4" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-width="0.8" stroke-dasharray="2 1.5"/>
+  <rect x="317.2" y="123.0" width="10.9" height="29.4" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-width="0.8" stroke-dasharray="2 1.5"/>
+  <rect x="339.8" y="123.0" width="10.9" height="29.4" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-width="0.8" stroke-dasharray="2 1.5"/>
+  <rect x="362.4" y="123.0" width="10.9" height="29.4" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-width="0.8" stroke-dasharray="2 1.5"/>
+  <rect x="385.0" y="123.0" width="10.9" height="29.4" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-width="0.8" stroke-dasharray="2 1.5"/>
+  <rect x="506" y="137" width="16" height="3.2" rx="1.5" fill="#FBBF24"/>
+  <polygon points="90,139 82,119 102,121 112,138" fill="rgba(52,211,153,0.28)" stroke="#34D399" stroke-width="1.3"/>
+  <polygon points="90,145 82,163 102,161 112,146" fill="rgba(52,211,153,0.28)" stroke="#34D399" stroke-width="1.3"/>
+  <line x1="75" y1="142" x2="85" y2="142" stroke="#34D399" stroke-width="1.7"/>
+  <ellipse cx="74" cy="142" rx="3.2" ry="11" fill="#FBBF24" fill-opacity="0.45" stroke="#FBBF24" stroke-width="1.1"/>
+  <circle cx="441.0" cy="82.0" r="2.2" fill="#FBBF24"/><polyline points="441.0,82.0 514.0,66.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="518.0" y="69.0" fill="#FBBF24" font-size="8.6" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Nuklear</text>
+  <circle cx="237.0" cy="125.0" r="2.2" fill="#FBBF24"/><polyline points="237.0,125.0 193.0,82.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="189.0" y="85.0" fill="#FBBF24" font-size="8.6" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">4x VLS</text>
+  <circle cx="82.0" cy="158.0" r="2.2" fill="#FBBF24"/><polyline points="82.0,158.0 78.0,182.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="82.0" y="185.0" fill="#FBBF24" font-size="8.6" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Skew-Propeller</text>
+  <line x1="62.0" y1="201.0" x2="62.0" y2="211.0" stroke="#6EE7B7" stroke-width="0.9" opacity="0.75"/><line x1="578.0" y1="201.0" x2="578.0" y2="211.0" stroke="#6EE7B7" stroke-width="0.9" opacity="0.75"/><line x1="62.0" y1="206.0" x2="235.6" y2="206.0" stroke="#6EE7B7" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="404.4" y1="206.0" x2="578.0" y2="206.0" stroke="#6EE7B7" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="320.0" y="209.0" fill="#D1FAE5" font-size="9.3" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">L = 111 m • ~6.000–7.… t</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(52,211,153,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">SSBN • Nuklear • Tiefe ~300 (Sch… • 4x VLS</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

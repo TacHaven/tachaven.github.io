@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_SW-066" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06111F"/>
+      <stop offset="100%" stop-color="#0A1A30"/>
+    </linearGradient>
+    <pattern id="g16_SW-066" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(56,189,248,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_SW-066" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_SW-066)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_SW-066)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_SW-066)" stroke="rgba(56,189,248,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#7DD3FC" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">SW-066</text>
+  <text x="82" y="24" fill="#E0F2FE" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">Queen Elizabeth-Klasse</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • BLUE • OSINT</text>
+  <text x="82" y="36" fill="#94A3B8" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">GBR (Royal Navy / NATO) • Flugzeugträger</text>
+  <line x1="24" y1="178" x2="616" y2="178" stroke="rgba(56,189,248,0.35)" stroke-width="1.1" stroke-dasharray="6 4"/>
+  <path d="M68,178 L78,192 L558,192 L576,178" fill="rgba(56,189,248,0.16)" fill-opacity="0.3" stroke="#38BDF8" stroke-width="0.9" stroke-dasharray="3 2.5"/>
+  <path d="M44,142 L536,142 Q571,142 596,125 L588,146 L574,178 L68,178 L58,156 L44,150 Z" fill="rgba(56,189,248,0.16)" stroke="#38BDF8" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="62" y1="151" x2="564" y2="151" stroke="#7DD3FC" stroke-width="0.9" opacity="0.7"/>
+  <rect x="262" y="152" width="34" height="16" fill="rgba(12,38,68,0.75)" stroke="#7DD3FC" stroke-width="0.8" opacity="0.8"/>
+  <rect x="412" y="152" width="34" height="16" fill="rgba(12,38,68,0.75)" stroke="#7DD3FC" stroke-width="0.8" opacity="0.8"/>
+  <polygon points="332,142 337,102 366,102 372,142" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="356" y="107" width="11" height="4" rx="1" fill="#FBBF24" fill-opacity="0.85"/>
+  <rect x="341.0" y="89" width="22" height="8" rx="1" fill="rgba(12,38,68,0.75)" stroke="#FBBF24" stroke-width="1.2"/>
+  <line x1="352.0" y1="102" x2="352.0" y2="97" stroke="#38BDF8" stroke-width="1.4"/>
+  <polygon points="186,142 191,106 222,106 228,142" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="212" y="111" width="11" height="4" rx="1" fill="#FBBF24" fill-opacity="0.85"/>
+  <polygon points="202.0,106 205.0,84 209.0,84 212.0,106" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.1"/>
+  <line x1="207.0" y1="84" x2="207.0" y2="74" stroke="#7DD3FC" stroke-width="1"/>
+  <polygon points="96,142 116,142 111,138 101,138 99,133 97,138" fill="#7DD3FC" opacity="0.65"/>
+  <polygon points="466,142 486,142 481,138 471,138 469,133 467,138" fill="#7DD3FC" opacity="0.65"/>
+  <polygon points="514,142 534,142 529,138 519,138 517,133 515,138" fill="#7DD3FC" opacity="0.65"/>
+  <circle cx="586.0" cy="126.0" r="2.2" fill="#FBBF24"/><polyline points="586.0,126.0 536.0,84.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="532.0" y="87.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">Ski-Jump (STOVL F-35B)</text>
+  <circle cx="352.0" cy="92.0" r="2.2" fill="#FBBF24"/><polyline points="352.0,92.0 418.0,64.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="422.0" y="67.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Insel 1 (Brücke + S1850M)</text>
+  <circle cx="207.0" cy="88.0" r="2.2" fill="#FBBF24"/><polyline points="207.0,88.0 136.0,68.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="132.0" y="71.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">Insel 2 (Flugleitung)</text>
+  <line x1="44.0" y1="201.0" x2="44.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="596.0" y1="201.0" x2="596.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="44.0" y1="206.0" x2="274.8" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="365.2" y1="206.0" x2="596.0" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="320.0" y="209.0" fill="#E0F2FE" font-size="9.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">L = 284,0 m</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">Queen Elizabeth-Klasse (GBR) • Doppelinsel-Design + Ski-Jump • Bis 36× F-35B…</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

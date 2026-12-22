@@ -1,27 +1,22 @@
 {
-  "id": "./",
   "name": "Specter — OSINT Tactical App",
   "short_name": "Specter",
-  "description": "Specter v3.19.4 — Offline OSINT-Datenbank (1.260 Systeme), 13 Rechner- & Lage-Module inkl. Cross-Range-Rechner, Maritim-Verbandsbuilder, COMAO-Builder, Übungs-Lage-Generator (OFFEN/OSINT), 3D-Globus v0.5.26 (Verbands-/COMAO-Sammelkontakte, KI-Modus, Zivil-ICAO/RVSM-Airways, FK-Inspektor, Mobile-Dock, einklappbare Seitenleisten) & OSINT-Kompendium v3.2 (122 Folien, 43 NTDS-Schaubilder) • © 2026 Christopher Schmitt",
-  "lang": "de",
+  "description": "Specter v3.21.0 — Offline OSINT-Datenbank (1.385 Systeme, 18 Fachreiter, Schema v2.1, 1.108 2D-CAD-Blueprints), 15 Rechner- & Lage-Module (inkl. Radar-Reichweite, Funk/LOS/SATCOM, Cross-Range, Quiz-Trainer & Übungs-Lage-Generator), Planer-Hub (Fleet-, COMAO- & BMD-Planer), 3D-Globus (EW/GNSS, Sat-Revisit, AAR/GeoJSON/KML/CoT, PIM-Tracks, India Time, KI-Modus, 569+ Zivil-ICAO / 170 Airways, Detailzoom 100×) & OSINT-Kompendium v3.3 (150 Folien, 50 NTDS-Schaubilder) • © 2026 Christopher Schmitt",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
   "background_color": "#050A12",
   "theme_color": "#070E1A",
   "icons": [
     {
       "src": "./icon-64.png",
       "sizes": "64x64",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
       "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     },
     {
       "src": "./icon-512.png",

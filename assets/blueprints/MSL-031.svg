@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_MSL-031" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06111F"/>
+      <stop offset="100%" stop-color="#0A1A30"/>
+    </linearGradient>
+    <pattern id="g16_MSL-031" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(56,189,248,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_MSL-031" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_MSL-031)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_MSL-031)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_MSL-031)" stroke="rgba(56,189,248,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#7DD3FC" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">MSL-031</text>
+  <text x="82" y="24" fill="#E0F2FE" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">IRIS-T SLM</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • BLUE • OSINT</text>
+  <text x="82" y="36" fill="#94A3B8" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">DEU / NATO (Diehl Defence) • SAM</text>
+  <line x1="36" y1="132" x2="604" y2="132" stroke="rgba(56,189,248,0.35)" stroke-width="0.8" stroke-dasharray="8 4"/>
+  <path d="M126,123 L460,123 Q495.1,124.3 514,132 Q495.1,139.7 460,141 L126,141 Z" fill="rgba(56,189,248,0.16)" stroke="#38BDF8" stroke-width="1.6"/>
+  <polygon points="126,125 114,123 114,141 126,139" fill="rgba(12,38,68,0.75)" stroke="#38BDF8" stroke-width="1.2"/>
+  <polygon points="186,123 198,114 380,114 396,123" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.2"/>
+  <polygon points="186,141 198,150 380,150 396,141" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.2"/>
+  <polygon points="134,123 128,105 154,105 162,123" fill="rgba(56,189,248,0.28)" stroke="#FBBF24" stroke-width="1.2"/>
+  <polygon points="134,141 128,159 154,159 162,141" fill="rgba(56,189,248,0.28)" stroke="#FBBF24" stroke-width="1.2"/>
+  <line x1="422" y1="124" x2="422" y2="140" stroke="#7DD3FC" stroke-width="0.9" stroke-dasharray="3 2" opacity="0.7"/>
+  <circle cx="290.0" cy="114.0" r="2.2" fill="#FBBF24"/><polyline points="290.0,114.0 344.0,78.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="348.0" y="81.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Längs-Strakes + Schubvektor (TVC)</text>
+  <circle cx="476.0" cy="125.0" r="2.2" fill="#FBBF24"/><polyline points="476.0,125.0 532.0,92.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="528.0" y="95.0" fill="#FBBF24" font-size="8.8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">Hochauflösender IIR-Suchkopf</text>
+  <line x1="126.0" y1="201.0" x2="126.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="514.0" y1="201.0" x2="514.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="126.0" y1="206.0" x2="249.2" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="390.8" y1="206.0" x2="514.0" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="320.0" y="209.0" fill="#E0F2FE" font-size="9.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">L ≈ 3,0 m • ~110 kg</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">IRIS-T SLM (Diehl DEU) • 40 km / 20 km Höhe • Hochagiler IIR-Suchkopf + TVC …</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

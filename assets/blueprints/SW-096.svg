@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_SW-096" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#061510"/>
+      <stop offset="100%" stop-color="#0A221A"/>
+    </linearGradient>
+    <pattern id="g16_SW-096" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(52,211,153,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_SW-096" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_SW-096)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(52,211,153,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_SW-096)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_SW-096)" stroke="rgba(52,211,153,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#34D399" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(52,211,153,0.16)" stroke="rgba(52,211,153,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#6EE7B7" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">SW-096</text>
+  <text x="82" y="24" fill="#D1FAE5" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">Martadinata-Klasse (SIGMA 10514) &amp; Merah Pu…</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • GREEN • OSINT</text>
+  <text x="82" y="36" fill="#94A3B8" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">IDN (TNI AL – Indonesische Marine) • Fregatte</text>
+  <line x1="24" y1="178" x2="616" y2="178" stroke="rgba(52,211,153,0.35)" stroke-width="1.1" stroke-dasharray="6 4"/>
+  <path d="M86,178 L98,191 L526,191 Q550,191 546,182 L540,178" fill="rgba(52,211,153,0.16)" fill-opacity="0.32" stroke="#34D399" stroke-width="0.9" stroke-dasharray="3 2"/>
+  <polygon points="74.0,155.0 432.0,155.0 444.0,150.0 566.0,146.0 540.0,178.0 84.0,178.0" fill="rgba(52,211,153,0.16)" stroke="#34D399" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="148,155 156,130 226,130 232,155" fill="rgba(52,211,153,0.16)" stroke="#34D399" stroke-width="1.3"/>
+  <line x1="78" y1="155" x2="145" y2="155" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <polygon points="230,155 242,124 442,124 456,150" fill="rgba(52,211,153,0.28)" stroke="#34D399" stroke-width="1.4"/>
+  <polygon points="376,124 384,106 432,106 440,124" fill="rgba(52,211,153,0.28)" stroke="#34D399" stroke-width="1.3"/>
+  <rect x="414" y="110" width="15" height="4" rx="1" fill="#FBBF24" fill-opacity="0.85"/>
+  <line x1="404.0" y1="106" x2="396.0" y2="56" stroke="#34D399" stroke-width="2"/>
+  <line x1="412.0" y1="106" x2="400.0" y2="74" stroke="#6EE7B7" stroke-width="1.1"/>
+  <rect x="388.0" y="53" width="16" height="5" fill="#FBBF24" fill-opacity="0.75"/>
+  <polygon points="266,124 261,104 286,104 292,124" fill="rgba(52,211,153,0.16)" stroke="#34D399" stroke-width="1.2"/>
+  <polygon points="482,149 485,140 498,140 502,149" fill="rgba(10,56,40,0.78)" stroke="#34D399" stroke-width="1.2"/>
+  <line x1="498" y1="143" x2="516" y2="136" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="462" y="146" width="20" height="4" fill="#FBBF24" fill-opacity="0.35" stroke="#FBBF24" stroke-width="1.1"/>
+  <circle cx="472.0" cy="146.0" r="2.2" fill="#FBBF24"/><polyline points="472.0,146.0 506.0,108.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="510.0" y="111.0" fill="#FBBF24" font-size="8.6" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">64x VLS geplant</text>
+  <g transform="translate(288,144) rotate(-26)"><rect x="0" y="-4.5" width="16" height="4.5" rx="1" fill="rgba(10,56,40,0.78)" stroke="#FBBF24" stroke-width="1.1"/></g>
+  <g transform="translate(296,144) rotate(-26)"><rect x="0" y="-4.5" width="16" height="4.5" rx="1" fill="rgba(10,56,40,0.78)" stroke="#FBBF24" stroke-width="1.1"/></g>
+  <circle cx="298.0" cy="138.0" r="2.2" fill="#FBBF24"/><polyline points="298.0,138.0 226.0,86.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="222.0" y="89.0" fill="#FBBF24" font-size="8.6" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">8x MM40 Exocet Block…</text>
+  <circle cx="404.0" cy="66.0" r="2.2" fill="#FBBF24"/><polyline points="404.0,66.0 468.0,62.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="472.0" y="65.0" fill="#FBBF24" font-size="8.6" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">Thales SMART-S Mk2 / As…</text>
+  <line x1="74.0" y1="201.0" x2="74.0" y2="211.0" stroke="#6EE7B7" stroke-width="0.9" opacity="0.75"/><line x1="566.0" y1="201.0" x2="566.0" y2="211.0" stroke="#6EE7B7" stroke-width="0.9" opacity="0.75"/><line x1="74.0" y1="206.0" x2="235.6" y2="206.0" stroke="#6EE7B7" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="404.4" y1="206.0" x2="566.0" y2="206.0" stroke="#6EE7B7" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="320.0" y="209.0" fill="#D1FAE5" font-size="9.3" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">L = 105,1 (Martadinata)…</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(52,211,153,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">Fregatte • ~2.365 (Mar… t • 28 kn • 64x VLS geplant</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

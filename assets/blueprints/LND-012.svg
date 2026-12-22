@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_LND-012" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#15070A"/>
+      <stop offset="100%" stop-color="#220C10"/>
+    </linearGradient>
+    <pattern id="g16_LND-012" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(248,113,113,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_LND-012" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_LND-012)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_LND-012)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_LND-012)" stroke="rgba(248,113,113,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#F87171" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="62" height="17" rx="4" fill="rgba(248,113,113,0.16)" stroke="rgba(248,113,113,0.5)" stroke-width="0.9"/>
+  <text x="47" y="23.5" fill="#FCA5A5" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">LND-012</text>
+  <text x="86" y="24" fill="#FEE2E2" font-size="11.8" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">T-72B3M (Obr. 2016 / 2022)</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="9" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">RUS / BLR</text>
+  <line x1="16" y1="35" x2="624" y2="35" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+  <line x1="95" y1="184" x2="545" y2="184" stroke="rgba(248,113,113,0.5)" stroke-width="1" stroke-dasharray="5,3"/><rect x="195" y="158" width="240" height="26" rx="13" fill="rgba(0,0,0,0.35)" stroke="#F87171" stroke-width="1.7"/><line x1="205" y1="161" x2="425" y2="161" stroke="#FCA5A5" stroke-width="0.8" opacity="0.6"/><circle cx="212.0" cy="171" r="9.0" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.2"/><circle cx="212.0" cy="171" r="2.4" fill="#F87171"/><circle cx="253.2" cy="171" r="9.0" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.2"/><circle cx="253.2" cy="171" r="2.4" fill="#F87171"/><circle cx="294.4" cy="171" r="9.0" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.2"/><circle cx="294.4" cy="171" r="2.4" fill="#F87171"/><circle cx="335.6" cy="171" r="9.0" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.2"/><circle cx="335.6" cy="171" r="2.4" fill="#F87171"/><circle cx="376.8" cy="171" r="9.0" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.2"/><circle cx="376.8" cy="171" r="2.4" fill="#F87171"/><circle cx="418.0" cy="171" r="9.0" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.2"/><circle cx="418.0" cy="171" r="2.4" fill="#F87171"/><polygon points="185,158 212,140 432,140 452,155 446,162 190,162" fill="rgba(248,113,113,0.14)" stroke="#F87171" stroke-width="1.8"/><rect x="200" y="150" width="235" height="10" fill="rgba(248,113,113,0.24)" stroke="#FCA5A5" stroke-width="0.9"/><path d="M262,140 L276,118 Q325,111 364,122 L386,140 Z" fill="rgba(248,113,113,0.24)" stroke="#F87171" stroke-width="1.8"/><rect x="236" y="123" width="28" height="15" rx="2" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.1"/><line x1="376" y1="127" x2="532" y2="122" stroke="#FEE2E2" stroke-width="4.2" stroke-linecap="round"/><rect x="438" y="121" width="26" height="7" rx="2" fill="rgba(248,113,113,0.24)" stroke="#FCA5A5" stroke-width="1.1" transform="rotate(-1.8 451 124)"/><rect x="305" y="106" width="14" height="11" fill="rgba(248,113,113,0.14)" stroke="#FCA5A5" stroke-width="1.1"/><circle cx="452" cy="124" r="2.2" fill="#FBBF24"/><polyline points="452,124 480,74 494,74" fill="none" stroke="#FBBF24" stroke-width="0.9" opacity="0.85"/><text x="497" y="77" fill="#FDE68A" font-size="8.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">125 mm Glattrohr</text><circle cx="320" cy="114" r="2.2" fill="#FBBF24"/><polyline points="320,114 240,72 226,72" fill="none" stroke="#FBBF24" stroke-width="0.9" opacity="0.85"/><text x="223" y="75" fill="#FDE68A" font-size="8.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">Relikt / ERA + Autolader</text><line x1="185" y1="202" x2="532" y2="202" stroke="#64748B" stroke-width="0.9" stroke-dasharray="3,2"/><line x1="185" y1="198" x2="185" y2="206" stroke="#94A3B8" stroke-width="1"/><line x1="532" y1="198" x2="532" y2="206" stroke="#94A3B8" stroke-width="1"/><rect x="316.5" y="195" width="84" height="13" rx="3" fill="rgba(6,14,26,0.85)"/><text x="358.5" y="205" fill="#CBD5E1" font-size="8" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">~9,5 m (inkl. Rohr) • ~46 t</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(248,113,113,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">Kampfpanzer (MBT) • ~46 t • ~60–65 km/h • 125 mm 2A46M-5 Glattrohr</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

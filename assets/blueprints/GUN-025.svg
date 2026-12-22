@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_GUN-025" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06111F"/>
+      <stop offset="100%" stop-color="#0A1A30"/>
+    </linearGradient>
+    <pattern id="g16_GUN-025" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(56,189,248,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_GUN-025" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_GUN-025)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_GUN-025)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_GUN-025)" stroke="rgba(56,189,248,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#7DD3FC" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">GUN-025</text>
+  <text x="82" y="24" fill="#E0F2FE" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">35 mm Skyranger 35 &amp; Oerlikon KDA (Gepard)</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • BLUE • OSINT</text>
+  <text x="82" y="36" fill="#94A3B8" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">DEU / CHE / ROU (Rheinmetall) • SHORAD-Rohrwaffe</text>
+  <line x1="28" y1="176" x2="612" y2="176" stroke="rgba(56,189,248,0.35)" stroke-width="1.1" stroke-dasharray="6 4"/>
+        <polygon points="134,150 148,120 426,120 456,142 446,154 134,154" fill="rgba(56,189,248,0.16)" stroke="#38BDF8" stroke-width="1.6"/>
+        <polygon points="214,120 232,88 334,88 352,120" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="1.5"/>
+        
+            <rect x="256" y="64" width="38" height="22" rx="3" fill="rgba(12,38,68,0.78)" stroke="#FBBF24" stroke-width="1.5"/>
+            <g transform="translate(338,100) rotate(-32)">
+              <rect x="0" y="-5" width="118" height="10" rx="1.5" fill="rgba(12,38,68,0.78)" stroke="#FBBF24" stroke-width="1.6"/>
+            </g>
+            <circle cx="275.0" cy="64.0" r="2.2" fill="#FBBF24"/><polyline points="275.0,64.0 202.0,62.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="198.0" y="65.0" fill="#FBBF24" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="end">AESA-Such-/Folgeradar +…</text><circle cx="414.0" cy="62.0" r="2.2" fill="#FBBF24"/><polyline points="414.0,62.0 482.0,64.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="486.0" y="67.0" fill="#FBBF24" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">35x228 mm AHEAD bzw. FA…</text><circle cx="176" cy="164" r="13" fill="rgba(12,38,68,0.78)" stroke="#38BDF8" stroke-width="1.5"/><circle cx="176" cy="164" r="5" fill="none" stroke="#7DD3FC" stroke-width="1"/><circle cx="246" cy="164" r="13" fill="rgba(12,38,68,0.78)" stroke="#38BDF8" stroke-width="1.5"/><circle cx="246" cy="164" r="5" fill="none" stroke="#7DD3FC" stroke-width="1"/><circle cx="336" cy="164" r="13" fill="rgba(12,38,68,0.78)" stroke="#38BDF8" stroke-width="1.5"/><circle cx="336" cy="164" r="5" fill="none" stroke="#7DD3FC" stroke-width="1"/><circle cx="404" cy="164" r="13" fill="rgba(12,38,68,0.78)" stroke="#38BDF8" stroke-width="1.5"/><circle cx="404" cy="164" r="5" fill="none" stroke="#7DD3FC" stroke-width="1"/>
+  <line x1="134.0" y1="201.0" x2="134.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="526.0" y1="201.0" x2="526.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="134.0" y1="206.0" x2="223.9" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="436.1" y1="206.0" x2="526.0" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="330.0" y="209.0" fill="#E0F2FE" font-size="9.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">Kal. 35 mm • 1.000 (Skyr… S/min</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">SHORAD-Rohrwaffe • RW ~2,2–2,7 (R… NM • 35x228 mm AHEAD bzw. FA… • AESA-Such…</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>

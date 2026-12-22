@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <defs>
+    <linearGradient id="bg_UXS-034" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06111F"/>
+      <stop offset="100%" stop-color="#0A1A30"/>
+    </linearGradient>
+    <pattern id="g16_UXS-034" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="rgba(56,189,248,0.09)" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="g64_UXS-034" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#g16_UXS-034)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="640" height="240" rx="10" fill="url(#bg_UXS-034)"/>
+  <rect x="1" y="1" width="638" height="238" rx="9" fill="url(#g64_UXS-034)" stroke="rgba(56,189,248,0.5)" stroke-width="1.2"/>
+  <path d="M10,22 L10,10 L22,10 M618,10 L630,10 L630,22 M10,218 L10,230 L22,230 M618,230 L630,230 L630,218" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.55"/>
+  <rect x="16" y="12" width="58" height="17" rx="4" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.5)" stroke-width="0.9"/>
+  <text x="45" y="23.5" fill="#7DD3FC" font-size="9.5" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="middle">UXS-034</text>
+  <text x="82" y="24" fill="#E0F2FE" font-size="12" font-weight="800" font-family="Segoe UI,Arial,Helvetica,sans-serif">MQ-8C Fire Scout</text>
+  <text x="624" y="23" fill="#FBBF24" font-size="8.8" font-weight="800" font-family="Consolas,Courier New,monospace" text-anchor="end">BLUEPRINT • BLUE • OSINT</text>
+  <text x="82" y="36" fill="#94A3B8" font-size="8.8" font-family="Segoe UI,Arial,Helvetica,sans-serif">USA (US Navy) • UAV – VTOL / Bord</text>
+  <line x1="36" y1="138" x2="604" y2="138" stroke="rgba(56,189,248,0.35)" stroke-width="0.8" stroke-dasharray="8 4"/>
+            <rect x="316" y="92" width="14" height="14" rx="2" fill="rgba(12,38,68,0.78)" stroke="#38BDF8" stroke-width="1.3"/>
+            <line x1="176" y1="94" x2="466" y2="94" stroke="#FBBF24" stroke-width="2.3" stroke-linecap="round"/>
+            <path d="M126,128 L106,98 L128,98 L148,128 L256,128 L280,108 L382,108 L452,126 L464,144 L440,152 L276,152 L254,138 L126,136 Z" fill="rgba(56,189,248,0.16)" stroke="#38BDF8" stroke-width="1.6"/>
+            <circle cx="114" cy="108" r="11" fill="none" stroke="#FBBF24" stroke-width="1.3" stroke-dasharray="4 2"/>
+            <circle cx="440" cy="154" r="6" fill="rgba(12,38,68,0.78)" stroke="#FBBF24" stroke-width="1.3"/>
+            <circle cx="440.0" cy="160.0" r="2.2" fill="#FBBF24"/><polyline points="440.0,160.0 496.0,180.0" fill="none" stroke="#FBBF24" stroke-width="0.95" stroke-opacity="0.88"/><text x="500.0" y="183.0" fill="#FBBF24" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="start">AN/ZPY-8 Osprey AESA-Se…</text>
+  <line x1="92.0" y1="201.0" x2="92.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="560.0" y1="201.0" x2="560.0" y2="211.0" stroke="#7DD3FC" stroke-width="0.9" opacity="0.75"/><line x1="92.0" y1="206.0" x2="232.3" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><line x1="419.7" y1="206.0" x2="560.0" y2="206.0" stroke="#7DD3FC" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/><text x="326.0" y="209.0" fill="#E0F2FE" font-size="9.2" font-weight="700" font-family="Consolas,Courier New,monospace" text-anchor="middle">~1.200 kg Nutzlast / 2.721…</text>
+  <line x1="16" y1="219" x2="624" y2="219" stroke="rgba(56,189,248,0.17)" stroke-width="0.9"/>
+  <text x="18" y="231" fill="#94A3B8" font-size="8.5" font-weight="700" font-family="Consolas,Courier New,monospace">UAV – VTOL / Bord • ~135 kn • RW: ~150 NM Radius • Primär ISR/OTHT</text>
+  <text x="622" y="231" fill="#94A3B8" font-size="8" font-family="Consolas,Courier New,monospace" text-anchor="end">SPECTER v3.21 • 2D-SEITENRISS</text>
+</svg>
