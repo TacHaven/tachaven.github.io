@@ -1,4 +1,4 @@
-const CACHE_NAME = 'specter-ghp-v3.21.1-final';
+const CACHE_NAME = 'specter-ghp-v3.21.2';
 const CORE_ASSETS = ['./', './index.html', './manifest.json', './sw.js'];
 
 self.addEventListener('install', (e) => {
