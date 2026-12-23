@@ -1,17 +1,14 @@
-# Specter v3.22.0 — GitHub Pages & PWA Update-Paket
+# Specter — OSINT Tactical Suite (v3.22.1 • Golden Baseline)
 
-**Stand:** 22.12.2026 • **App:** Specter v3.22.0 • **3D-Globus:** v0.5.28 • **SW-Cache:** `specter-ghp-v3.22.0`
+**100 % Offline-First • Privates, nicht-amtliches OSINT-Lern- und Simulationsprojekt**
 
-## Enthaltene Dateien
-- `index.html` — Vollständige Specter v3.22.0 PWA (inkl. 1.385 OSINT-Systemen, 18 Fachreitern, Schema v2.1, OSINT-Kompendium v3.3 mit 150 Folien / 50 NTDS-Schaubildern & 3D-Globus v0.5.28)
-- `manifest.json` & `sw.js` — PWA-Manifest & Service Worker (`specter-ghp-v3.22.0`, behält `specter-blueprints-v1` offline bei)
-- `icon-64.png`, `icon-192.png`, `icon-512.png`, `favicon.ico`, `.nojekyll`
+## Kernumfang (v3.22.1 / 3D-Globus v0.5.29)
+- **OSINT-Master-Datenbank (Schema v2.1):** 1.385 Systeme über 18 Fachreiter (100 % offline, 1.108 eigene 2D-CAD-Blueprints unter `assets/blueprints/` + 277 taktische NTDS-Funktionssysteme, keine externen Online-Referenzfotos).
+- **15 taktische Offline-Rechner & Trainer:** Verbund-AAW & BMD, Cross-Range (HVU-AAW), ASuW-Sättigung, COMAO vs. IADS, C-UAS & Ökonomie, Radar-Reichweitenberechnung (20 Seegebiete × Sommer/Winter, 750 DB-RCS-Ziele, X/Y-Keule), Radarhorizont, ASW-Suchraum, Minenabwehr (Q-Route), Transit & RAS / Luft-AAR, Schnell-Umrechner & 300+-Glossar, Funk-/LOS-/SATCOM-Rechner, Erkennungs- & Quiz-Trainer, Übungs-Lage-Generator (OFFEN/OSINT) sowie 3D-Globus-Brücke.
+- **3 operative Planer:** Fleet-Builder, COMAO-Builder & Missile Defense Planner (5 Flugprofile, Starthöhe, Radarkeulen, Forward-Looker LOR/EOR & flache Horizont-Ansicht).
+- **3D-Globus & 2D-Karte (v0.5.29):** 896 Systeme, 175 Basen, 569/3.500+ Zivil-ICAO, 170 RVSM-Airways, PIM-See-Pathfinding (0 Landtreffer), Coord Attack (TOT) inkl. Waffenwahl & synchronisierter Ein-Knopf-Live-Simulation, KI-Gefechtsmodus, EW/GNSS, Sat-Revisit & 4:3-AAR-/GIS-Exporte.
+- **OSINT-Kompendium v3.3:** 150 Folien, 50 symmetrische NTDS-Schaubilder & 4:3-PPTX-Export.
+- **Rechtskonformität & Datenschutz:** 100 % lokale Ausführung, kein Tracking, alle optionalen Online-Abrufe strikt per Opt-in, zentraler Quellen-, Lizenz-, Disclaimer- & Impressums-Block in `⚙️ Optionen`.
 
-## Hinweis zu `assets/blueprints/` (1.108 2D-CAD-Blueprints)
-Alle 1.108 2D-CAD-Blueprints (`assets/blueprints/*.svg` + `manifest.json`) sind seit v3.21.2 unverändert im Repository `TacHaven.github.io` vorhanden. Beim Entpacken dieses Update-Pakets ins Repo-Stammverzeichnis bleiben `assets/blueprints/` sowie `src-tauri/` & `.github/` vollständig unberührt erhalten.
-
-## Neuerungen in v3.22.0
-1. **Missile Defense Planner (Host & 3D-Globus/2D-Karte):** 5 Flugprofile (`ballistic`, `quasibm`, `hcm`, `lacm`, `seaskim`), korrigierte Modelle für 3M22 Zirkon (Scramjet-HCM ~32 km) & AS-24 Killjoy (ALBM mit 55.000-ft-Starthöhe), einstellbare Starthöhe, AAW-/CIWS-Abwehr, zuschaltbare Radarkeulen & platzierbare Forward-Looker-Radare (z. B. AN/TPY-2 Kürecik/Türkei mit 2-Pass-LOR/EOR-Cueing).
-2. **Radar-Reichweitenberechnung:** Stufenlose Regler (+ Auto-Reset) für Länge (NM) und Höhe (ft) der Reichweitenkeule sowie 20 Gegner-RCS-Presets.
-3. **India-Time-Waffenwahl (3D-Globus & KI):** Effektor-Dropdown pro beteiligter Einheit (inkl. Rohrwaffen `GUN` wie 127/130/76 mm bei Nahdistanz) mit smarter Distanz-Vorauswahl & Live-TOT-Neuberechnung.
-4. **Synchronisierte Ein-Knopf-Live-Simulation (3D-Globus & 2D-Karte):** Gemeinsamer Play-Start & Zeitraffer (`1×`, `2×`, `5×`, `10×`, `30×`, `60×`) für gleichzeitige Einheitenbewegung und Gefechtsablauf inkl. verankerter Abschussposition und dynamischer Zielverfolgung.
+## Deployment (GitHub Pages / Tauri)
+Dieses Update-Paket enthält die 9 aktualisierten Kern-Dateien (`index.html`, `manifest.json`, `sw.js`, Icons, `.nojekyll`, `README.md`). Die 1.108 unveränderten Blueprint-SVGs unter `assets/blueprints/` bleiben im Repository erhalten.

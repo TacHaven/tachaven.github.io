@@ -1,12 +1,14 @@
 {
   "name": "Specter — OSINT Tactical App",
   "short_name": "Specter",
-  "description": "Specter v3.22.0 — Offline OSINT-Datenbank (1.385 Systeme, 18 Fachreiter, Schema v2.1, 1.108 2D-CAD-Blueprints), 15 Rechner- & Lage-Module (inkl. Radar-Reichweitenkeule mit stufenlosen Reglern & 20 RCS-Presets, Funk/LOS/SATCOM, Cross-Range, Quiz-Trainer & Übungs-Lage-Generator), Planer-Hub (Fleet-, COMAO- & Missile Defense Planner mit 5 Flugprofilen, Starthöhe & Forward-Looker-Radaren), 3D-Globus v0.5.28 (India-Time-Waffenwahl, synchronisierte Ein-Knopf-Live-Simulation, EW/GNSS, Sat-Revisit, AAR/GeoJSON/KML/CoT, PIM-Tracks, KI-Modus) & OSINT-Kompendium v3.3 (150 Folien, 50 NTDS-Schaubilder) • © 2026 Christopher Schmitt",
+  "version": "3.22.1",
+  "description": "100 % Offline-First OSINT Tactical Suite: 1.385 Systeme (18 Fachreiter), 15 Offline-Rechner, 3 operative Planer (Fleet-, COMAO- & Missile Defense Planner), 3D-Globus v0.5.29 & OSINT-Kompendium v3.3 (150 Folien).",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#050A12",
+  "background_color": "#070E1A",
   "theme_color": "#070E1A",
+  "orientation": "any",
   "icons": [
     {
       "src": "./icon-64.png",
