@@ -1,5 +1,5 @@
 /* Specter PWA Service Worker (GitHub Pages • Network-First for HTML/Manifest, Cache-First for immutable Blueprints) */
-const CACHE_NAME = 'specter-ghp-v3.23.1';
+const CACHE_NAME = 'specter-ghp-v3.23.3';
 const BP_CACHE = 'specter-blueprints-v1';
 const CORE_ASSETS = [
   './',
