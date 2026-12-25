@@ -1,14 +1,22 @@
-# Specter — OSINT Tactical Suite (v3.22.1 • Golden Baseline)
+# Specter — OSINT Tactical App (v3.33.0 / 3D-Globus v0.5.47)
 
-**100 % Offline-First • Privates, nicht-amtliches OSINT-Lern- und Simulationsprojekt**
+**Release-Typ:** Sammel-Release (ORBAT-Bibliothek, Aktive Trigger-Zonen & ROE, Differenziertes Schadensmodell, Taktische Datenlink-/DDIL-Abdeckung, Kompendium v4.0 mit Großübungen & 56 NTDS-Schaubildern, Live-Verkehrs-Feeds ADS-B/AIS + Offline-White-Shipping, Go-Live-Abschluss-Check & High-Detail 3D-Inspektor Welle 2 über alle 1.385 Einheiten)  
+**Stand:** 25.12.2026  
+**Basis:** 100 % Offline-First HTML5/PWA + Tauri • 1.385 OSINT-Systeme (18 Fachreiter, Schema v2.1) • 18 Offline-Module + 4-Reiter-Planer-Hub • 1.385/1.385 High-Detail Smooth-Mesh 3D-Einheiten (Welle 2 komplett) • OSINT-Kompendium v4.0 (172 Folien / 56 NTDS-Schaubilder / 51 Kapitel + 11B) • 3D-Globus v0.5.47 (WEGO, Fog of War, ESM-Crossfix, RTS-Rechtsklick, Auto-Selbstschutz, Kampagne, Replay-Scrubber, OPZ-Drills, ORBAT, Trigger-ROE, Subsystem-Schaden, Link-16/CEC/DDIL & Live-Verkehr).
 
-## Kernumfang (v3.22.1 / 3D-Globus v0.5.29)
-- **OSINT-Master-Datenbank (Schema v2.1):** 1.385 Systeme über 18 Fachreiter (100 % offline, 1.108 eigene 2D-CAD-Blueprints unter `assets/blueprints/` + 277 taktische NTDS-Funktionssysteme, keine externen Online-Referenzfotos).
-- **15 taktische Offline-Rechner & Trainer:** Verbund-AAW & BMD, Cross-Range (HVU-AAW), ASuW-Sättigung, COMAO vs. IADS, C-UAS & Ökonomie, Radar-Reichweitenberechnung (20 Seegebiete × Sommer/Winter, 750 DB-RCS-Ziele, X/Y-Keule), Radarhorizont, ASW-Suchraum, Minenabwehr (Q-Route), Transit & RAS / Luft-AAR, Schnell-Umrechner & 300+-Glossar, Funk-/LOS-/SATCOM-Rechner, Erkennungs- & Quiz-Trainer, Übungs-Lage-Generator (OFFEN/OSINT) sowie 3D-Globus-Brücke.
-- **3 operative Planer:** Fleet-Builder, COMAO-Builder & Missile Defense Planner (5 Flugprofile, Starthöhe, Radarkeulen, Forward-Looker LOR/EOR & flache Horizont-Ansicht).
-- **3D-Globus & 2D-Karte (v0.5.29):** 896 Systeme, 175 Basen, 569/3.500+ Zivil-ICAO, 170 RVSM-Airways, PIM-See-Pathfinding (0 Landtreffer), Coord Attack (TOT) inkl. Waffenwahl & synchronisierter Ein-Knopf-Live-Simulation, KI-Gefechtsmodus, EW/GNSS, Sat-Revisit & 4:3-AAR-/GIS-Exporte.
-- **OSINT-Kompendium v3.3:** 150 Folien, 50 symmetrische NTDS-Schaubilder & 4:3-PPTX-Export.
-- **Rechtskonformität & Datenschutz:** 100 % lokale Ausführung, kein Tracking, alle optionalen Online-Abrufe strikt per Opt-in, zentraler Quellen-, Lizenz-, Disclaimer- & Impressums-Block in `⚙️ Optionen`.
+## Inhalte dieses GitHub-Update-Pakets
+- `index.html` — Haupt-App **Specter v3.33.0** (bit-identisch zu `Specter_v3.33.0.html`)
+- `sw.js` — Service Worker (`specter-ghp-v3.33.0`, Network-First für App-Kern, Cache-First für unveränderliche Blueprints)
+- `manifest.json` — PWA-Manifest (relative Pfade für GitHub Pages & Tauri)
+- `README.md` — Release-Hinweis
 
-## Deployment (GitHub Pages / Tauri)
-Dieses Update-Paket enthält die 9 aktualisierten Kern-Dateien (`index.html`, `manifest.json`, `sw.js`, Icons, `.nojekyll`, `README.md`). Die 1.108 unveränderten Blueprint-SVGs unter `assets/blueprints/` bleiben im Repository erhalten.
+## Neu in v3.33.0 (Punkte 1–9)
+- **Punkt 1 — Eigene ORBAT- / Verbands-Vorlagen-Bibliothek:** 8 kuratierte BLUE/RED-Standard-ORBATs + eigene speicherbare Verbände in Fleet-Builder, COMAO-Builder, Strg+K-Befehlspalette und direkt im 3D-Globus inkl. Voll-Profil-Backup (`specter-profile-backup-v2`) für Desktop↔Handy-Synchronisation.
+- **Punkt 2 — Aktive Trigger-Zonen & ROE-Sperrgebiete:** Eingezeichnete Zonen (MEZ, Sperrgebiet, 12-SM-Grenze) überwachen live Einflüge/Durchfahrten mit Brevity-Alarm (`INTRUDER` / `ZONE BREACH`) und optionaler ROE-Freigabe für die KI (`KI_FREE_INTRUDER` / `KI_FREE_ALL`).
+- **Punkt 3 — Differenziertes Schadensmodell:** Realistische Subsystem-Schäden statt Binär-Ausfall — **Mobility Kill** (Fahrtverlust), **Sensor Kill** (Radar-Ausfall → Looker-Abhängigkeit), **Firepower Kill** (VLS-/Starter-Ausfall) und **Sinking** inkl. sichtbarer Status-Marker, Live-Simulations- & WEGO-Auswertung sowie Szenario-Persistenz.
+- **Punkt 4 — Taktische Funk-/Datenlink-Abdeckung direkt auf 3D-Globus:** Live-Anzeige von Link-16- und CEC-Verbindungslinien (inkl. Relais-Kette über E-2D / AWACS / GlobalEye) sowie lokalen **DDIL-Ausfallzonen** bei gegnerischem EW-Jamming inkl. direkter Auswirkung auf Looker-Shooter-Feuerleitung.
+- **Punkt 5 — Großes Kompendium-Update v4.0 (5 Alpha & 5 Bravo):** Ausbau von 150 auf **172 Folien** und von 50 auf **56 NTDS-Schaubilder** (2× Supersampling, 6 neue Grafiken), logische 9-Domänen-Gliederung, Nachzug aller Suiten (ASMD/EW, Space/NavWar, IAMD/BMD, ASW/SVP/LLA/SGR/Amphibik, WEGO/Fog-of-War/Crossfix/ROE/Schaden) sowie neues umfassendes Referenzkapitel **Militärische Großübungen & Manöver (NATO, EU, DEU, RUS & CHN — strikt OFFEN/OSINT)** direkt verknüpft mit dem 3D-Globus-Sondergebiete-Layer.
+- **Punkt 6 — Live-Verkehrs-Feeds (ADS-B / regionales Live-AIS + weltweiter Offline-White-Shipping-Simulator):** Opt-in Live-Feeds (standardmäßig AUS gemäß DSGVO/Regel #14) über offene Community-/Behörden-APIs kombiniert mit einem 100-%-Offline-White-Shipping- & Luftverkehrs-Simulator (SLOCs/VTGs & Schattenflotten-Kontakte) in 3D-Globus, 2D-Karte & LIVE-Modus.
+- **Punkt 7 — Go-Live-Abschluss-Check (§ 5 DDG, Regel #14 & OPZ-Teaser-Konzept):** Interaktiver Go-Live-Status- & Compliance-Checker in `⚙️ Optionen` inkl. lokaler Impressums-Konfiguration (§ 5 DDG), vollständiger Quellen-/Lizenz-Nachweise (NASA Blue Marble, Natural Earth, ETOPO1, AWS/Mapzen Terrarium, OurAirports, Fintraffic/adsb.lol), Opt-in-Audit & integriertem OPZ-Teaser-Skript.
+- **Punkt 8 — High-Detail 3D-Inspektor-Ausbau Welle 2 (8 Alpha, 8 Bravo & 8 Charlie — Regel #16):** Vollständiger Smooth-Mesh-Ausbau aller 18 DB-Fachreiter auf **1.385 / 1.385 (100 %)** klassenspezifische Einzelgeometrien (Überwasser, Amphibik, U-Boote, Luftfahrzeuge, Flugkörper, UxS inkl. API-Bugfix, Landstreitkräfte, Land-IADS, Radar, EloKa, Laser, Weltraum, Rohrwaffen, Bomben, Handwaffen, Unterwasserwaffen, Sonare & C4ISR).
+- **Punkt 9 — Querschnittliche Fehlerüberprüfung (Regel #9):** Voll-QA über Host (`38.380` JS-Zeilen, `869` Fkt.), 3D-Globus `v0.5.47` (`37.747` JS-Zeilen, `1.020` Fkt.), `sw.js`, `manifest.json`, alle CSS-Variablen, Inline-Handler, DOM-IDs, Embedded-JSON-Blöcke, Live-Traffic-UI-Sync in `applyScenarioPayload`/`resetCleanSlate`, Kompendium-v4.0-Zähler-Harmonisierung, 0 Regel-#13-Treffer & ZIP-CRC-32-Integrität.
