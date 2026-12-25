@@ -1,14 +1,19 @@
-# Specter — OSINT Tactical App (v3.34.7 / 3D-Globus v0.5.55 — Phase 2 Komplett)
+# Specter — OSINT Tactical App (v3.34.8 / 3D-Globus v0.5.55 — Prio-0 Smoke-Test-Hotfix)
 
 **Release-Typ:** Cockpit-UX & RTS-Bedienungs-Release (4-Ecken-HUD-Raster, Kartenlinsen & Fokus-Dimming, Basis/Experte-Umschalter, Domänenspezifische Kontext-Befehlsleiste, RTS-Kontrollgruppen 1–5, Smooth WASD/Pfeiltasten/Q·E-Kamera, 30-Sek.-Kurzhilfe & FOW-konformer Hover-Quick-Peek)  
 **Stand:** 25.12.2026  
 **Basis:** 100 % Offline-First HTML5/PWA + Tauri • 1.385 OSINT-Systeme (18 Fachreiter, Schema v2.1) • 18 Offline-Module + 4-Reiter-Planer-Hub • 1.385/1.385 High-Detail Smooth-Mesh 3D-Einheiten (Welle 2 komplett) • OSINT-Kompendium v4.0 (172 Folien / 56 NTDS-Schaubilder / 51 Kapitel + 11B) • 3D-Globus v0.5.55 (Cockpit-UX, WEGO, Fog of War, ESM-Crossfix, RTS-Rechtsklick & Kontrollgruppen 1–5, WASD-Kamera, Hover-Peek, Auto-Selbstschutz, Kampagne, Replay-Scrubber, OPZ-Drills, ORBAT, Trigger-ROE, Subsystem-Schaden, Link-16/CEC/DDIL & Live-Verkehr).
 
 ## Inhalte dieses GitHub-Update-Pakets
-- `index.html` — Haupt-App **Specter v3.34.7** (bit-identisch zu `Specter_v3.34.7.html`)
-- `sw.js` — Service Worker (`specter-ghp-v3.34.7`, Network-First für App-Kern, Cache-First für unveränderliche Blueprints)
+- `index.html` — Haupt-App **Specter v3.34.8** (bit-identisch zu `Specter_v3.34.8.html`)
+- `sw.js` — Service Worker (`specter-ghp-v3.34.8`, Network-First für App-Kern, Cache-First für unveränderliche Blueprints)
 - `manifest.json` — PWA-Manifest (relative Pfade für GitHub Pages & Tauri)
 - `README.md` — Release-Hinweis
+
+## Neu in v3.34.8 (25.12.2026 — Prio-0 Hotfix nach erstem Tauri-Smoke-Test)
+- **ASuW-Sättigungsrechner (`renderAsuw` / `computeWayneHughesSalvo`):** Echten `ReferenceError: asuwState is not defined` behoben, der alle 21 ASuW-Presets blockierte; Übergabe der realen `asuwReg`- & `asuwTargets`-Werte (inkl. `totalLaunched` & `totalSinkEq` für das Wayne-Hughes-Salvo-Model).
+- **DEV-Volltest-Presets (`aaw`, `tf`, `comao`):** Fehlerhafte Preset-Felder korrigiert (AAW-Bedrohungen auf `{oniks, zirkon, kalibr, owa}` + `Number()||0`-Absicherung in `renderCalc`; Fleet- & COMAO-Bedrohungen auf 4-Feld-Tupel `[lbl, cat, brg, distNm]`) — 0 `NaN`-Ausgaben mehr.
+- **Smoke-Test Quiz-Check:** Temporäres `quizRun`-Objekt (mit `try/finally`-Restore) und Prüfung auf `qSample.q || qSample.prompt`, sodass der Frage-Generator ohne vorher manuell gestartete Quiz-Runde korrekt getestet wird.
 
 ## Neu in v3.34.7 (25.12.2026 — Phase-2-Abschluss-QA nach Regel #9 & DEV-Kurztest-Nachzug, 10/10 komplett)
 
