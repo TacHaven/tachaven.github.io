@@ -1,7 +1,7 @@
 {
   "name": "Specter — OSINT Tactical App",
   "short_name": "Specter",
-  "description": "100 % Offline OSINT Tactical Suite (v3.33.0 • 1.385 Systeme • 18 Module • 4-Reiter-Planer-Hub • 3D-Globus v0.5.47 • 172-Folien-Kompendium v4.0)",
+  "description": "100 % Offline OSINT Tactical Suite (v3.34.7 • 1.385 Systeme • 18 Module • 4-Reiter-Planer-Hub • 3D-Globus v0.5.55 • 172-Folien-Kompendium v4.0)",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
