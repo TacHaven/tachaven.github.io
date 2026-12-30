@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <rect width="640" height="240" fill="#190A0D"/>
+  <line x1="40" y1="28" x2="40" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="80" y1="28" x2="80" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="120" y1="28" x2="120" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="160" y1="28" x2="160" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="200" y1="28" x2="200" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="240" y1="28" x2="240" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="280" y1="28" x2="280" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="320" y1="28" x2="320" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="360" y1="28" x2="360" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="400" y1="28" x2="400" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="440" y1="28" x2="440" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="480" y1="28" x2="480" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="520" y1="28" x2="520" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="560" y1="28" x2="560" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="600" y1="28" x2="600" y2="214" stroke="#33141A" stroke-width="0.7"/><line x1="0" y1="40" x2="640" y2="40" stroke="#33141A" stroke-width="0.7"/><line x1="0" y1="70" x2="640" y2="70" stroke="#33141A" stroke-width="0.7"/><line x1="0" y1="100" x2="640" y2="100" stroke="#33141A" stroke-width="0.7"/><line x1="0" y1="130" x2="640" y2="130" stroke="#33141A" stroke-width="0.7"/><line x1="0" y1="160" x2="640" y2="160" stroke="#33141A" stroke-width="0.7"/><line x1="0" y1="190" x2="640" y2="190" stroke="#33141A" stroke-width="0.7"/>
+  <line x1="20" y1="132" x2="620" y2="132" stroke="#33141A" stroke-width="1.0" stroke-dasharray="5,4"/>
+  <rect x="0" y="0" width="640" height="26" fill="#7F1D1D" fill-opacity="0.75"/>
+  <text x="12" y="17" fill="#FEE2E2" font-family="Consolas,Calibri,sans-serif" font-size="11.5" font-weight="700">[RED] IAD-058 • SA-28 Gambler [S-350E Witjas — 50R6A Batterie]</text>
+  <text x="628" y="17" fill="#F5D77A" font-family="Calibri,Arial,sans-serif" font-size="10" font-weight="700" text-anchor="end">RUS • 50P6A 12-Zellen-TEL + 50N6A AESA-Feuerleitradar</text>
+  <g stroke="#F87171" fill="#3B1219" stroke-width="1.5" stroke-linejoin="round">
+    <rect x="115" y="132" width="275" height="14" fill="#541922"/>
+           <polygon points="115,132 128,104 182,104 182,132" fill="#541922"/>
+           <rect x="205" y="72" width="165" height="58" rx="2"/>
+           <line x1="246" y1="72" x2="246" y2="130"/><line x1="287" y1="72" x2="287" y2="130"/><line x1="328" y1="72" x2="328" y2="130"/>
+           <circle cx="148" cy="150" r="13" fill="#541922"/><circle cx="295" cy="150" r="13" fill="#541922"/><circle cx="345" cy="150" r="13" fill="#541922"/>
+           <rect x="435" y="132" width="120" height="14" fill="#541922"/>
+           <polygon points="468,132 485,80 525,94 508,132" fill="#F87171" fill-opacity="0.35"/>
+           <circle cx="458" cy="150" r="12" fill="#541922"/><circle cx="528" cy="150" r="12" fill="#541922"/>
+  </g>
+  <circle cx="185" cy="118" r="2.4" fill="#F5D77A"/><polyline points="185,118 145,58" fill="none" stroke="#F5D77A" stroke-width="1.0" stroke-dasharray="2,2"/><text x="141" y="61" fill="#F5D77A" font-family="Calibri,Arial,sans-serif" font-size="9.5" font-weight="700" text-anchor="end">BAZ-69092 6×6 Kabine</text><circle cx="315" cy="88" r="2.4" fill="#F5D77A"/><polyline points="315,88 290,48" fill="none" stroke="#F5D77A" stroke-width="1.0" stroke-dasharray="2,2"/><text x="286" y="51" fill="#F5D77A" font-family="Calibri,Arial,sans-serif" font-size="9.5" font-weight="700" text-anchor="end">12× Senkrechtstart-Kanister (9M96E2 / 9M100)</text><circle cx="495" cy="92" r="2.4" fill="#F5D77A"/><polyline points="495,92 515,52" fill="none" stroke="#F5D77A" stroke-width="1.0" stroke-dasharray="2,2"/><text x="519" y="55" fill="#F5D77A" font-family="Calibri,Arial,sans-serif" font-size="9.5" font-weight="700" text-anchor="start">50N6A Multifunktions-AESA (X-Band)</text>
+  <line x1="16" y1="226" x2="136" y2="226" stroke="#F5D77A" stroke-width="1.5"/>
+  <line x1="16" y1="222" x2="16" y2="230" stroke="#F5D77A" stroke-width="1.5"/>
+  <line x1="136" y1="222" x2="136" y2="230" stroke="#F5D77A" stroke-width="1.5"/>
+  <text x="76" y="222" fill="#F5D77A" font-family="Consolas,Calibri,sans-serif" font-size="9" text-anchor="middle">BAZ-69092 6×6 • 12× 9M96D / 9M100 VLS je TEL</text>
+  <text x="626" y="230" fill="#FEE2E2" fill-opacity="0.7" font-family="Consolas,Calibri,sans-serif" font-size="8.5" text-anchor="end">SPECTER 2D-CAD • OFFEN / OSINT</text>
+</svg>
