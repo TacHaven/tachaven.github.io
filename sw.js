@@ -1,5 +1,5 @@
-// Specter Service Worker — GitHub Pages & Offline PWA (v3.39.0)
-const CACHE_NAME = 'specter-ghp-v3.39.0';
+// Specter Service Worker — GitHub Pages & Offline PWA (v3.40.3)
+const CACHE_NAME = 'specter-ghp-v3.40.3';
 const BP_CACHE = 'specter-blueprints-v1';
 const CORE_ASSETS = [
   './',
@@ -25,6 +25,29 @@ self.addEventListener('activate', event => {
       keys.map(k => (k !== CACHE_NAME && k !== BP_CACHE) ? caches.delete(k) : Promise.resolve())
     )).then(() => self.clients.claim())
   );
+});
+
+self.addEventListener('message', event => {
+  const d = event && event.data;
+  if (!d || typeof d !== 'object') return;
+  if (d.type === 'SPECTER_SKIP_WAITING') {
+    self.skipWaiting();
+  } else if (d.type === 'SPECTER_OFFLINE_SW_UPDATE' && typeof d.htmlText === 'string' && d.htmlText.length > 100000) {
+    event.waitUntil(
+      caches.open(CACHE_NAME).then(async cache => {
+        const hdrs = { 'Content-Type': 'text/html; charset=utf-8' };
+        await cache.put('./index.html', new Response(d.htmlText, { status: 200, headers: hdrs }));
+        await cache.put('./', new Response(d.htmlText, { status: 200, headers: hdrs }));
+        if (event.source && event.source.postMessage) {
+          event.source.postMessage({ type: 'SPECTER_OFFLINE_SW_UPDATED', ok: true, cache: CACHE_NAME });
+        }
+      }).catch(err => {
+        if (event.source && event.source.postMessage) {
+          event.source.postMessage({ type: 'SPECTER_OFFLINE_SW_UPDATED', ok: false, error: String(err) });
+        }
+      })
+    );
+  }
 });
 
 self.addEventListener('fetch', event => {

@@ -1,8 +1,8 @@
 {
   "name": "Specter — OSINT Tactical Suite",
   "short_name": "Specter",
-  "version": "3.39.0",
-  "description": "Offline-fähige taktische OSINT-Analyse-, Simulations- und Kompendium-Suite (1.397 Systeme, 3D-Globus v0.5.65, Kompendium v5.0).",
+  "version": "3.40.3",
+  "description": "Offline-fähige taktische OSINT-Analyse-, Simulations- und Kompendium-Suite (1.397 Systeme, 3D-Globus v0.5.68, Kompendium v5.0, LAN-OPZ & Air-Gapped Strict Mode).",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
